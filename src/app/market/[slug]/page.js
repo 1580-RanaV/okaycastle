@@ -155,10 +155,10 @@ export default async function ProductPage({ params }) {
                 </p>
               </div>
             ) : (
-              <div className="rounded border border-black/10 bg-black/5 p-4 text-sm leading-relaxed text-black">
+              <div className="rounded border border-black/10 bg-black/5 p-4 text-sm text-center leading-relaxed text-black">
                 {product.onSale
-                  ? 'Reservations are currently closed / waitlist only. Reach out to the studio to be notified for the next drop.'
-                  : 'This archive build is currently out of stock / not available. Follow the studio channel for any future reservations.'}
+                  ? 'Reservations are currently closed / waitlist only. Reach out to the castle to be notified for the next drop.'
+                  : 'This piece is currently out of stock / not available. Follow the castle for any future updates.'}
               </div>
             )}
 

@@ -131,6 +131,47 @@ const catalog = [
       "Lycra ribbed neck that holds shape",
     ],
   },
+  {
+    id: "OC-05",
+    slug: "red-oc-tshirt",
+    title: "Red OC Logo Tshirt",
+    price: 11900,
+    currency: "INR",
+    onSale: false,
+    reservationsOpen: false,
+    palette: {
+      name: "Lava red",
+      color: "#ce051f",
+    },
+    photo: "/products/red-regular-tshirt-front.png",
+
+    details:
+      "A unisex t-shirt with a loose, boxy silhouette crafted from 100% combed cotton in a 220 GSM bio-washed body. Built for comfort with a soft handfeel, long-lasting color hold, and a clean drape. Printed using sustainable water-based, toxin-free inks with a lower carbon footprint. Side-seamed for structure and durability.",
+
+    informationCare:
+      "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
+
+    sizeChart: [
+      { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
+      { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
+      { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
+      { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
+    ],
+
+    shipping:
+      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+
+    // --- Updated highlights ---
+    highlights: [
+      "Unisex t-shirt with a loose, boxy fit",
+      "100% combed cotton — soft, breathable, durable",
+      "220 GSM bio-washed fabric",
+      "Sustainable water-based, toxin-free inks",
+      "Side-seamed construction for long-term structure",
+      "Clean drape and premium handfeel",
+    ],
+  }
+
 ];
 
 const defaultOrder = catalog.map((product) => product.slug);

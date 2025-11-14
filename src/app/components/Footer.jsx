@@ -134,7 +134,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-black/10 py-6 sm:py-7 md:py-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-[11px] sm:text-xs md:text-sm text-black/55">
+        <div className="py-6 sm:py-7 md:py-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-[11px] sm:text-xs md:text-sm text-black/55">
           <p className="tracking-wide text-center sm:text-left">
             Okaycastle Studio &copy; {new Date().getFullYear()}
           </p>
