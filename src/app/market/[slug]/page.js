@@ -16,6 +16,19 @@ const formatPrice = (price, currency = 'INR') =>
     minimumFractionDigits: 0,
   }).format(price)
 
+const getGalleryConfig = (count) => {
+  if (count <= 1) {
+    return { type: 'single', columns: 1, rows: 1 }
+  }
+  if (count === 2) {
+    return { type: 'grid', columns: 2, rows: 1 }
+  }
+  if (count === 3) {
+    return { type: 'grid', columns: 2, rows: 2, featureFirst: true }
+  }
+  return { type: 'grid', columns: 2, rows: Math.ceil(count / 2) }
+}
+
 export function generateStaticParams() {
   return getProductSlugs().map((slug) => ({ slug }))
 }
@@ -64,6 +77,8 @@ export default async function ProductPage({ params }) {
   }
   const reservationStatus = getReservationStatus(product)
   const canReserve = product.onSale && product.reservationsOpen
+  const galleryImages = product.photos?.length ? product.photos : [product.photo]
+  const galleryConfig = getGalleryConfig(galleryImages.length)
 
   const accordionSections = [
     {
@@ -103,15 +118,48 @@ export default async function ProductPage({ params }) {
 
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="space-y-8">
-            <div className="relative aspect-[2/3] overflow-hidden">
-              <Image
-                src={product.photo}
-                alt={product.title}
-                fill
-                sizes="(max-width: 1024px) 90vw, 50vw"
-                className="object-cover"
-                priority
-              />
+            <div className="relative aspect-[2/3] overflow-hidden rounded-sm bg-black/5">
+              {galleryConfig.type === 'single' ? (
+                <Image
+                  src={galleryImages[0]}
+                  alt={product.title}
+                  fill
+                  sizes="(max-width: 1024px) 90vw, 50vw"
+                  className="object-cover"
+                  priority
+                />
+              ) : (
+                <div
+                  className="absolute inset-0 grid h-full w-full gap-2 sm:gap-3"
+                  style={{
+                    gridTemplateColumns: `repeat(${galleryConfig.columns}, minmax(0, 1fr))`,
+                    gridTemplateRows: `repeat(${galleryConfig.rows}, minmax(0, 1fr))`,
+                  }}
+                >
+                  {galleryImages.map((photoSrc, index) => {
+                    const spanFullWidth = galleryConfig.featureFirst && index === 0
+                    const cellClasses = ['relative', 'overflow-hidden', 'rounded-sm', spanFullWidth ? 'col-span-2' : null]
+                      .filter(Boolean)
+                      .join(' ')
+
+                    return (
+                      <div
+                        key={`${photoSrc}-${index}`}
+                        className={cellClasses}
+                      >
+                        <Image
+                          src={photoSrc}
+                          alt={`${product.title} view ${index + 1}`}
+                          fill
+                          sizes="(max-width: 1024px) 90vw, 50vw"
+                          className="object-cover"
+                          priority={index === 0}
+                        />
+                      </div>
+                    )
+                  })}
+                </div>
+              )}
             </div>
           </div>
 

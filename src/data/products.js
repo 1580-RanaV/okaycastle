@@ -12,6 +12,12 @@ const catalog = [
       color: "#0b0b0c",
     },
     photo: "/products/black-hoodie-front.png",
+    photos: [
+      "/products/black-hoodie-front.png",
+      "/products/black-hoodie-2.png",
+      "/products/black-hoodie-3.png",
+      "/products/black-hoodie-4.png",
+    ],
     details:
       "A structured thermal hood built on a 400 GSM super-combed cotton terry with a measured 10% polyester thread for quiet recovery. Pre-shrunk, bio-washed, and framed with derby-knit rib to keep the drop-shoulder line steady. An okaycastle build.",
     informationCare:
@@ -44,6 +50,12 @@ const catalog = [
       color: "#7a7a7a",
     },
     photo: "/products/grey-hoodie-front.png",
+    photos: [
+      "/products/grey-hoodie-front.png",
+      "/products/grey-hoodie-2.png",
+      "/products/grey-hoodie-3.png",
+      "/products/grey-hoodie-4.png",
+    ],
     details:
       "A heathered thermal hood built on a 400 GSM super-combed cotton terry, anchored with a 10% polyester filament for subtle resilience. Pre-shrunk, bio-washed, and finished with derby-knit rib to frame the relaxed shoulder drop. An okaycastle build.",
     informationCare:
@@ -76,6 +88,12 @@ const catalog = [
       color: "#f5f5f0",
     },
     photo: "/products/white-tshirt-front.png",
+    photos: [
+      "/products/white-tshirt-front.png",
+      "/products/white-tshirt-2.png",
+      "/products/white-tshirt-3.png",
+      "/products/white-tshirt-4.png",
+    ],
     details:
       "An oversized unisex terry tee cut in a 260 GSM body with a 90% cotton, 10% polyester build. Pre-shrunk with a relaxed drop-shoulder block, looped inners for a soft interior, and a lycra ribbed neck that holds its line through wear. An okaycastle build.",
     informationCare:
@@ -110,6 +128,12 @@ const catalog = [
       color: "#0f0f12",
     },
     photo: "/products/black-tshirt-front.png",
+    photos: [
+      "/products/black-tshirt-front.png",
+      "/products/black-tshirt-2.png",
+      "/products/black-tshirt-3.png",
+      "/products/black-tshirt-4.png",
+    ],
     details:
       "An oversized unisex terry tee cut in a 260 GSM body with a 90% cotton, 10% polyester build. Pre-shrunk with a relaxed drop-shoulder block, looped inners for a soft interior, and a lycra ribbed neck that holds its line through wear. An okaycastle build.",
     informationCare:
