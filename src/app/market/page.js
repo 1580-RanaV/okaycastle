@@ -39,15 +39,14 @@ export default function MarketPage() {
           </p>
         </section>
 
-        <section className="grid gap-y-16 gap-x-10 sm:grid-cols-2 xl:grid-cols-4">
-          
+        <section className="grid grid-cols-2 gap-y-16 gap-x-6 sm:gap-x-10 xl:grid-cols-4">
           {products.map((product, index) => (
             <Link
               key={product.slug}
               href={`/market/${product.slug}`}
-              className="group flex flex-col gap-4"
+              className="group flex w-full flex-col items-center gap-4 text-center"
             >
-              <div className="relative aspect-[2/3] overflow-hidden">
+              <div className="relative mx-auto aspect-[2/3] w-full max-w-[220px] overflow-hidden">
                 <Image
                   src={product.photo}
                   alt={product.title}
@@ -57,25 +56,16 @@ export default function MarketPage() {
                   priority={index === 0}
                 />
               </div>
-
-              <div className="space-y-3">
+              <div className="flex flex-col items-center gap-2 text-center">
                 <p className="text-sm text-black">{getReservationStatus(product)}</p>
-                <div className="flex items-baseline justify-between gap-4">
-                  <div>
-                    <p className="text-lg tracking-tight text-black">{product.title}</p>
-                    <p className="text-xs uppercase tracking-[0.3em] text-black">#{product.id}</p>
-                  </div>
-                  <p className="text-base text-black">{formatPrice(product.price, product.currency)}</p>
-                </div>
+                <p className="text-lg tracking-tight text-black">{product.title}</p>
+                <p className="text-base text-black">{formatPrice(product.price, product.currency)}</p>
                 {product.palette && (
-                  <div className="flex items-center gap-2 text-xs text-black">
-                    <span
-                      className="h-3 w-8 border"
-                      style={{ backgroundColor: product.palette.color }}
-                      aria-hidden="true"
-                    />
-                    <span className="tracking-[0.3em] text-[0.65rem]">{product.palette.name}</span>
-                  </div>
+                  <span
+                    className="h-3 w-10 border border-black/20"
+                    style={{ backgroundColor: product.palette.color }}
+                    aria-hidden="true"
+                  />
                 )}
               </div>
             </Link>

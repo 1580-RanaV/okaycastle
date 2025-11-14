@@ -68,7 +68,7 @@ export default function PhotoGrid() {
               rel="noopener noreferrer"
               className="text-sm underline underline-offset-2"
             >
-              @byokaycastle
+              @okaycastlebrand
             </a>
           </div>
         </div>

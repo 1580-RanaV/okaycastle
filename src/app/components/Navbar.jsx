@@ -120,18 +120,30 @@ export default function HeroText() {
           >
             {/* nav items */}
             <nav className="flex-1 overflow-y-auto px-6 py-10">
-              <div className="space-y-6">
-                {MOBILE_NAV_ITEMS.map((item) => (
-                  <div key={item.href}>
-                    <Link
-                      href={item.href}
-                      onClick={closeMenu}
-                      className="block text-base tracking-normal text-black transition-opacity hover:opacity-60"
-                    >
-                      {renderLabel(item.label, item.href)}
-                    </Link>
-                  </div>
-                ))}
+              <div className="flex flex-col gap-8">
+                <Link href="/" onClick={closeMenu} className="inline-flex w-32">
+                  <Image
+                    src="/logo.png"
+                    alt="Okaycastle Studio"
+                    width={240}
+                    height={120}
+                    className="h-auto w-full object-contain"
+                    priority={false}
+                  />
+                </Link>
+                <div className="space-y-6 text-left">
+                  {MOBILE_NAV_ITEMS.map((item) => (
+                    <div key={item.href}>
+                      <Link
+                        href={item.href}
+                        onClick={closeMenu}
+                        className="block text-lg tracking-normal text-black transition-opacity hover:opacity-60"
+                      >
+                        {renderLabel(item.label, item.href)}
+                      </Link>
+                    </div>
+                  ))}
+                </div>
               </div>
             </nav>
           </div>

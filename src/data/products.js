@@ -2,7 +2,7 @@ const catalog = [
   {
     id: "OCBH01",
     slug: "obsidian-hoodie",
-    title: "Black Hoodie",
+    title: "Monogram hoodie in black",
     price: 56800,
     currency: "INR",
     onSale: true,
@@ -34,7 +34,7 @@ const catalog = [
   {
     id: "OCGH01",
     slug: "obsidian-marl-hoodie",
-    title: "Grey Hoodie",
+    title: "Monogram hoodie in grey",
     price: 56800,
     currency: "INR",
     onSale: true,
@@ -66,7 +66,7 @@ const catalog = [
   {
     id: "OC-04",
     slug: "white-core-tshirt",
-    title: "White Core Logo Tshirt",
+    title: "Monogram Tshirt in white",
     price: 28900,
     currency: "INR",
     onSale: false,
@@ -100,7 +100,7 @@ const catalog = [
   {
     id: "OC-04",
     slug: "black-core-tshirt",
-    title: "Black Core Logo Tshirt",
+    title: "Monogram Tshirt in black",
     price: 28900,
     currency: "INR",
     onSale: false,
@@ -134,7 +134,7 @@ const catalog = [
   {
     id: "OC-05",
     slug: "red-oc-tshirt",
-    title: "Red OC Logo Tshirt",
+    title: "OC Tshirt in red",
     price: 11900,
     currency: "INR",
     onSale: false,
