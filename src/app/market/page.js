@@ -9,8 +9,12 @@ import { orderProducts, getReservationStatus } from '@/data/products'
 const MARKET_ORDER = [
   'obsidian-hoodie',
   'obsidian-marl-hoodie',
+  'black-castlehorse-sweatshirt',
+  'red-sweatshirt',
   'black-core-tshirt',
   'white-core-tshirt',
+  'horse-at-castle-tshirt',
+  'red-regular-tshirt',
 ]
 
 const formatPrice = (price, currency = 'INR') =>

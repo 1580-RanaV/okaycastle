@@ -1,9 +1,10 @@
 const catalog = [
+  // Black hoodie
   {
     id: "OCBH01",
     slug: "obsidian-hoodie",
     title: "Monogram hoodie in black",
-    price: 56800,
+    price: 5490,
     currency: "INR",
     onSale: true,
     reservationsOpen: true,
@@ -37,11 +38,13 @@ const catalog = [
       "Relaxed drop-shoulder drape",
     ],
   },
+
+  // Grey hoodie
   {
     id: "OCGH01",
     slug: "obsidian-marl-hoodie",
     title: "Monogram hoodie in grey",
-    price: 56800,
+    price: 5490,
     currency: "INR",
     onSale: true,
     reservationsOpen: true,
@@ -75,11 +78,134 @@ const catalog = [
       "Relaxed drop-shoulder drape",
     ],
   },
+
+  // Black sweatshirt
   {
-    id: "OC-04",
+    id: "OCBS01",
+    slug: "black-castlehorse-sweatshirt",
+    title: "Horse at the castle Sweatshirt",
+    price: 4390,
+    currency: "INR",
+    onSale: false,
+    reservationsOpen: false,
+    palette: {
+      name: "Obsidian black",
+      color: "#0b0b0c",
+    },
+    photo: "/products/black-sweatshirt-front.png",
+    photos: [
+      "/products/black-sweatshirt-front.png",
+      "/products/black-sweatshirt-2.png",
+      "/products/black-sweatshirt-3.png",
+      "/products/black-hoodie-4.png",
+    ],
+    details:
+      "An oversized unisex sweatshirt built on a dense 400 GSM super-combed cotton terry with a 90% cotton, 10% polyester build for quiet resilience. Pre-shrunk, bio-washed, and finished with derby rib at the hem and cuffs to hold the drop-shoulder line through wear. Cut to drape easy over tees or on its own. An okaycastle build.",
+    informationCare:
+      "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
+    sizeChart: [
+      { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
+      { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
+      { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
+      { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
+    ],
+    shipping:
+      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+    highlights: [
+      "Unisex oversized sweatshirt",
+      "400 GSM super-combed terry body",
+      "90% cotton / 10% polyester build",
+      "Pre-shrunk and bio-washed for longevity",
+      "Derby ribbed hem and cuffs",
+      "Relaxed drop-shoulder drape",
+    ],
+  },
+
+  // Red sweatshirt
+  {
+    id: "OCRS01",
+    slug: "red-sweatshirt",
+    title: "OC Sweatshirt in red",
+    price: 4390,
+    currency: "INR",
+    onSale: false,
+    reservationsOpen: false,
+    palette: {
+      name: "Lava red",
+      color: "#ce051f",
+    },
+    photo: "/products/red-sweatshirt.png",
+    photos: ["/products/red-sweatshirt.png"],
+    details:
+      "A unisex oversized sweatshirt cut from a 400 GSM super-combed cotton terry with a 90% cotton, 10% polyester composition for structure and warmth. Pre-shrunk and bio-washed for a stable, broken-in feel from first wear, finished with derby rib at the hem and cuffs to steady the drop-shoulder frame. Built as a daily layer with a clean, relaxed drape. An okaycastle build.",
+    informationCare:
+      "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
+    sizeChart: [
+      { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
+      { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
+      { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
+      { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
+    ],
+    shipping:
+      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+    highlights: [
+      "Unisex oversized sweatshirt",
+      "400 GSM super-combed terry body",
+      "90% cotton / 10% polyester composition",
+      "Pre-shrunk and bio-washed for comfort",
+      "Derby ribbed hem and cuffs",
+      "Relaxed drop-shoulder profile",
+    ],
+  },
+
+  // Black tshirt
+  {
+    id: "OCBT01",
+    slug: "black-core-tshirt",
+    title: "Monogram Tshirt in black",
+    price: 2990,
+    currency: "INR",
+    onSale: false,
+    reservationsOpen: false,
+    palette: {
+      name: "Obsidian black",
+      color: "#0b0b0c",
+    },
+    photo: "/products/black-tshirt-front.png",
+    photos: [
+      "/products/black-tshirt-front.png",
+      "/products/black-tshirt-2.png",
+      "/products/black-sleeve.png",
+      "/products/black-tshirt-4.png",
+    ],
+    details:
+      "An oversized unisex terry tee cut in a 260 GSM body with a 90% cotton, 10% polyester build. Pre-shrunk with a relaxed drop-shoulder block, looped inners for a soft interior, and a lycra ribbed neck that holds its line through wear. An okaycastle build.",
+    informationCare:
+      "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
+    sizeChart: [
+      { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
+      { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
+      { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
+      { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
+    ],
+    shipping:
+      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+    highlights: [
+      "Unisex terry oversized tee",
+      "260 GSM body with looped inners",
+      "90% cotton / 10% polyester",
+      "Pre-shrunk for consistent fit",
+      "Relaxed drop-shoulder profile",
+      "Lycra ribbed neck that holds shape",
+    ],
+  },
+
+  // White tshirt
+  {
+    id: "OCWT01",
     slug: "white-core-tshirt",
     title: "Monogram Tshirt in white",
-    price: 28900,
+    price: 2990,
     currency: "INR",
     onSale: false,
     reservationsOpen: false,
@@ -115,77 +241,38 @@ const catalog = [
       "Lycra ribbed neck that holds shape",
     ],
   },
+
   {
-    id: "OC-04",
-    slug: "black-core-tshirt",
-    title: "Monogram Tshirt in black",
-    price: 28900,
+    id: "OCHT01",
+    slug: "horse-at-castle-tshirt",
+    title: "Horse at the castle Tshirt",
+    price: 2990,
     currency: "INR",
     onSale: false,
     reservationsOpen: false,
     palette: {
       name: "Obsidian black",
-      color: "#0f0f12",
+      color: "#0b0b0c",
     },
-    photo: "/products/black-tshirt-front.png",
+    photo: "/products/horse-tshirt-front.png",
     photos: [
-      "/products/black-tshirt-front.png",
-      "/products/black-tshirt-2.png",
-      "/products/black-tshirt-3.png",
-      "/products/black-tshirt-4.png",
+      "/products/horse-tshirt-front.png",
+      "/products/horse-tshirt-2.png",
+      "/products/horse-tshirt-3.png",
+      "/products/black-sleeve.png",
     ],
-    details:
-      "An oversized unisex terry tee cut in a 260 GSM body with a 90% cotton, 10% polyester build. Pre-shrunk with a relaxed drop-shoulder block, looped inners for a soft interior, and a lycra ribbed neck that holds its line through wear. An okaycastle build.",
-    informationCare:
-      "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
-    sizeChart: [
-      { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
-      { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
-      { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
-      { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
-    ],
-    shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
-    highlights: [
-      "Unisex terry oversized tee",
-      "260 GSM body with looped inners",
-      "90% cotton / 10% polyester",
-      "Pre-shrunk for consistent fit",
-      "Relaxed drop-shoulder profile",
-      "Lycra ribbed neck that holds shape",
-    ],
-  },
-  {
-    id: "OC-05",
-    slug: "red-oc-tshirt",
-    title: "OC Tshirt in red",
-    price: 11900,
-    currency: "INR",
-    onSale: false,
-    reservationsOpen: false,
-    palette: {
-      name: "Lava red",
-      color: "#ce051f",
-    },
-    photo: "/products/red-regular-tshirt-front.png",
-
     details:
       "A unisex t-shirt with a loose, boxy silhouette crafted from 100% combed cotton in a 220 GSM bio-washed body. Built for comfort with a soft handfeel, long-lasting color hold, and a clean drape. Printed using sustainable water-based, toxin-free inks with a lower carbon footprint. Side-seamed for structure and durability.",
-
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
-
     sizeChart: [
       { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
       { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
       { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
       { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
     ],
-
     shipping:
       "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
-
-    // --- Updated highlights ---
     highlights: [
       "Unisex t-shirt with a loose, boxy fit",
       "100% combed cotton — soft, breathable, durable",
@@ -194,11 +281,59 @@ const catalog = [
       "Side-seamed construction for long-term structure",
       "Clean drape and premium handfeel",
     ],
-  }
+  },
 
+  {
+    id: "OCHT01",
+    slug: "red-regular-tshirt",
+    title: "OC Tshirt in red",
+    price: 1990,
+    currency: "INR",
+    onSale: false,
+    reservationsOpen: false,
+    palette: {
+      name: "Obsidian black",
+      color: "#ce051f",
+    },
+    photo: "/products/red-regular-tshirt-front.png",
+    photos: [
+      "/products/red-regular-tshirt-front.png",
+    ],
+    details:
+      "A unisex t-shirt with a loose, boxy silhouette crafted from 100% combed cotton in a 220 GSM bio-washed body. Built for comfort with a soft handfeel, long-lasting color hold, and a clean drape. Printed using sustainable water-based, toxin-free inks with a lower carbon footprint. Side-seamed for structure and durability.",
+    informationCare:
+      "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
+    sizeChart: [
+      { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
+      { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
+      { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
+      { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
+    ],
+    shipping:
+      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+    highlights: [
+      "Unisex t-shirt with a loose, boxy fit",
+      "100% combed cotton — soft, breathable, durable",
+      "220 GSM bio-washed fabric",
+      "Sustainable water-based, toxin-free inks",
+      "Side-seamed construction for long-term structure",
+      "Clean drape and premium handfeel",
+    ],
+  },
 ];
 
-const defaultOrder = catalog.map((product) => product.slug);
+// explicit order: black hoodie, grey hoodie, black sweatshirt, red sweatshirt,
+// black tshirt, white tshirt, red tshirt
+const defaultOrder = [
+  "obsidian-hoodie",
+  "obsidian-marl-hoodie",
+  "black-castlehorse-sweatshirt",
+  "red-sweatshirt",
+  "black-core-tshirt",
+  "white-core-tshirt",
+  "horse-at-castle-tshirt",
+  "red-regular-tshirt",
+];
 
 export const products = catalog;
 export const productOrder = defaultOrder;
