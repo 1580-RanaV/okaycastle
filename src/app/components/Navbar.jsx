@@ -33,7 +33,7 @@ export default function HeroText() {
   const renderLabel = (label, href) => (isActive(href) ? `( ${label} )` : label)
   const navClasses = (href, size = 'text-base') =>
     `${size} tracking-normal text-black transition-opacity hover:opacity-60 ${
-      isActive(href) ? 'font-bold' : 'font-notch'
+      isActive(href) ? 'font-notch' : 'font-notch'
     }`
 
   return (

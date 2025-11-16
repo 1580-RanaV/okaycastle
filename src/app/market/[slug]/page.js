@@ -172,9 +172,9 @@ export default async function ProductPage({ params }) {
                 Buying / {purchaseStatusLabel}
               </p> */}
               <p className="text-xs uppercase tracking-[0.3em] text-black/50">Reference: {product.id}</p>
-              <h1 className="text-3xl font-bold tracking-tight text-black sm:text-4xl">{product.title}</h1>
+              <h1 className="text-3xl font-notch tracking-tight text-black sm:text-4xl">{product.title}</h1>
               
-              <p className="text-lg font-bold text-black">{formatPrice(product.price, product.currency)}</p>
+              <p className="text-lg font-notch text-black">{formatPrice(product.price, product.currency)}</p>
             </div>
 
             <p className="text-base leading-relaxed text-black">{product.details}</p>

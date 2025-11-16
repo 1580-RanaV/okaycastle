@@ -98,7 +98,7 @@ const NotifyModalTrigger = ({ productTitle }) => {
 
             <div className="space-y-4">
               <p className="text-xs uppercase tracking-[0.3em] text-black/50">Notify me</p>
-              <h2 className="text-2xl font-bold tracking-tight text-black">Okaycastle waitlist</h2>
+              <h2 className="text-2xl font-notch tracking-tight text-black">Okaycastle waitlist</h2>
               <p className="text-sm leading-relaxed text-black/80">
                 Share an email and we will write before {productTitle} returns to the market.
               </p>

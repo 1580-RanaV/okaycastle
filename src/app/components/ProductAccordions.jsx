@@ -14,7 +14,7 @@ const AccordionRow = ({ id, label, content, defaultOpen = false }) => {
         aria-expanded={open}
         aria-controls={`${id}-panel`}
       >
-        <span className="text-base font-bold uppercase tracking-[0.35em]">{label}</span>
+        <span className="text-base font-notch uppercase tracking-[0.35em]">{label}</span>
         <span
           className={`text-xl font-light transition-transform duration-300 ${
             open ? 'rotate-45 text-black' : 'text-black/60'

@@ -81,7 +81,7 @@ const catalog = [
   {
     id: "OCBS01",
     slug: "black-castlehorse-sweatshirt",
-    title: "Palfrey Sweatshirt in black",
+    title: "Destrier Sweatshirt in black",
     price: 42390,
     currency: "INR",
     onSale: false,
@@ -120,7 +120,7 @@ const catalog = [
   {
     id: "OCRS01",
     slug: "red-sweatshirt",
-    title: "Palfrey Sweatshirt in red",
+    title: "Destrier Sweatshirt in red",
     price: 42390,
     currency: "INR",
     onSale: false,
@@ -132,7 +132,7 @@ const catalog = [
     photo: "/products/red-sweatshirt.png",
     photos: ["/products/red-sweatshirt.png"],
     details:
-      "The Palfrey block reimagined in heraldic red. The generous drape keeps its composure, sleeves collapse elegantly, and the color offers one confident accent against monochrome layers.",
+      "The Destrier block reimagined in heraldic red. The generous drape keeps its composure, sleeves collapse elegantly, and the color offers one confident accent against monochrome layers.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -231,7 +231,7 @@ const catalog = [
   {
     id: "OCHT01",
     slug: "horse-at-castle-tshirt",
-    title: "Palfrey Tshirt in black",
+    title: "Destrier Tshirt in black",
     price: 22990,
     currency: "INR",
     onSale: false,
@@ -248,7 +248,7 @@ const catalog = [
       "/products/black-sleeve.png",
     ],
     details:
-      "A boxy tee bearing the Palfrey crest with a matte finish. The roomy cut still lands tidy at the hip, and the graphic feels like a modern relic from the castle stable.",
+      "A boxy tee bearing the Destrier crest with a matte finish. The roomy cut still lands tidy at the hip, and the graphic feels like a modern relic from the castle stable.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -261,7 +261,7 @@ const catalog = [
       "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
       "220 GSM bio-washed 100% combed cotton body",
-      "Water-based, toxin-free Palfrey artwork",
+      "Water-based, toxin-free Destrier artwork",
       "Side-seamed construction that locks the boxy drape",
     ],
   },

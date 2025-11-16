@@ -75,9 +75,9 @@ export default function MarketPage() {
                     <h2 className="text-sm font-normal tracking-tight text-black leading-snug">
                       {product.title}
                     </h2>
-                    <p className="text-sm font-light text-black">
+                    {/* <p className="text-sm font-light text-black">
                       {formatPrice(product.price, product.currency)}
-                    </p>
+                    </p> */}
                   </div>
 
                   {product.palette && (

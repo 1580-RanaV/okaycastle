@@ -35,7 +35,7 @@ const Footer = () => {
           <div className="grid gap-12 sm:gap-14 lg:gap-16 md:grid-cols-[1.2fr_1.1fr] lg:grid-cols-[1.4fr_1.2fr_0.9fr] items-start">
             {/* About Section */}
             <section className="space-y-4 sm:space-y-5 text-sm sm:text-base">
-              <p className="text-black font-bold">
+              <p className="text-black font-notch">
                 OKAYCASTLE
               </p>
               <h2 className="text-lg sm:text-xl md:text-2xl tracking-tight">
@@ -51,7 +51,7 @@ const Footer = () => {
             {/* Subscribe Section */}
             <section>
               <div className="space-y-4 sm:space-y-5">
-                <p className="text-black font-bold">
+                <p className="text-black font-notch">
                   CASTLE MISSIVES
                 </p>
                 <h3 className="text-lg sm:text-xl md:text-2xl tracking-tight">
@@ -106,7 +106,7 @@ const Footer = () => {
 
             {/* Links Section */}
             <nav aria-label="Footer links">
-              <p className="text-black font-bold mb-4 sm:mb-5">
+              <p className="text-black font-notch mb-4 sm:mb-5">
                 MAP
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-2 gap-y-3 sm:gap-y-4 gap-x-6 text-sm sm:text-base">
