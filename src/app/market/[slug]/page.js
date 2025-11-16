@@ -40,12 +40,12 @@ export async function generateMetadata({ params }) {
   const product = getProductBySlug(slug)
   if (!product) {
     return {
-      title: 'Okaycastle Market',
+      title: 'OKAYCASTLE MARKET',
     }
   }
 
   return {
-    title: `${product.title} - Okaycastle Market`,
+    title: `${product.title} - Okaycastle Market`.toUpperCase(),
     description: product.details,
   }
 }
@@ -168,11 +168,12 @@ export default async function ProductPage({ params }) {
 
           <div className="space-y-8">
             <div className="space-y-3 text-black">
-              <p className="text-xs uppercase tracking-[0.4em] text-black/60">
+              {/* <p className="text-xs uppercase tracking-[0.4em] text-black/50">
                 Buying / {purchaseStatusLabel}
-              </p>
+              </p> */}
+              <p className="text-xs uppercase tracking-[0.3em] text-black/50">Reference: {product.id}</p>
               <h1 className="text-3xl font-bold tracking-tight text-black sm:text-4xl">{product.title}</h1>
-              <p className="text-xs uppercase tracking-[0.3em] text-black">Ref: {product.id}</p>
+              
               <p className="text-lg font-bold text-black">{formatPrice(product.price, product.currency)}</p>
             </div>
 
