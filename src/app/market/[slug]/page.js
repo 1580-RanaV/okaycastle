@@ -167,7 +167,7 @@ export default async function ProductPage({ params }) {
             <div className="space-y-3 text-black">
               <p className="text-base">{reservationStatus}</p>
               <h1 className="text-3xl font-normal tracking-tight text-black sm:text-4xl">{product.title}</h1>
-              <p className="text-xs uppercase tracking-[0.3em] text-black">#{product.id}</p>
+              <p className="text-xs uppercase tracking-[0.3em] text-black">Ref: {product.id}</p>
               <p className="text-lg text-black">{formatPrice(product.price, product.currency)}</p>
             </div>
 
@@ -203,10 +203,10 @@ export default async function ProductPage({ params }) {
                 </p>
               </div>
             ) : (
-              <div className="rounded border border-black/10 bg-black/5 p-4 text-sm text-center leading-relaxed text-black">
+              <div className="rounded border border-black p-4 text-sm text-center leading-relaxed text-black">
                 {product.onSale
                   ? 'Reservations are currently closed / waitlist only. Reach out to the castle to be notified for the next drop.'
-                  : 'This piece is currently out of stock / not available. Follow the castle for any future updates.'}
+                  : 'Get notified'}
               </div>
             )}
 

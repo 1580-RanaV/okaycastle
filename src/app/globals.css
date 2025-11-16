@@ -32,18 +32,20 @@ body {
   background: #ffffff;
   color: #000000;
   font-family: 'font-notch', Arial, Helvetica, sans-serif;
-  font-size: 0.9rem !important; /* force all text to 1rem */
+  font-size: 0.85rem !important; /* force all text to 1rem */
   line-height: 1.4;
   margin: 0;
   padding: 0;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
 }
 
 /* Apply globally to every element */
 * {
-  font-size: 0.9rem !important;
+  font-size: 0.85rem !important;
   box-sizing: border-box;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
 }
 
 /* Remove scrollbar for all browsers */
