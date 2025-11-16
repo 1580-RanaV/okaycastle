@@ -20,7 +20,7 @@ const catalog = [
       "/products/black-hoodie-4.png",
     ],
     details:
-      "A structured thermal hood built on a 400 GSM super-combed cotton terry with a measured 10% polyester thread for quiet recovery. Pre-shrunk, bio-washed, and framed with derby-knit rib to keep the drop-shoulder line steady. An okaycastle build.",
+      "A structured hood with a sculpted drop shoulder that stays composed through travel. Panel seams skim the torso, the body falls with a calm drape, and the interior keeps warmth without bulk. Built as the Okaycastle uniform for late nights and first flights.",
     informationCare:
       "Store flat to preserve the sculpted hood. Machine wash cold with similar colors and dry away from direct light. Do not tumble.",
     sizeChart: [
@@ -30,12 +30,11 @@ const catalog = [
       { size: "IV / X-Large", chest: '50"', length: '28.5"', sleeve: '24.5"' },
     ],
     shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
-      "Dense 400 GSM jersey body",
-      "90/10 super-combed cotton blend",
-      "Derby knit hem and cuffs",
-      "Relaxed drop-shoulder drape",
+      "400 GSM super-combed terry body",
+      "90/10 cotton-poly blend engineered for quiet recovery",
+      "Derby-knit hem and cuffs framing the relaxed drop shoulder",
     ],
   },
 
@@ -60,7 +59,7 @@ const catalog = [
       "/products/grey-hoodie-4.png",
     ],
     details:
-      "A heathered thermal hood built on a 400 GSM super-combed cotton terry, anchored with a 10% polyester filament for subtle resilience. Pre-shrunk, bio-washed, and finished with derby-knit rib to frame the relaxed shoulder drop. An okaycastle build.",
+      "A heathered shell with a chalky marl surface paired with clean lines. The hood sits high yet relaxed, sleeves arc softly, and the body reads collected without shouting. Made for the days when the studio feels like sanctuary.",
     informationCare:
       "Store flat to preserve the sculpted hood. Machine wash cold with similar colors and dry away from direct light. Do not tumble.",
     sizeChart: [
@@ -70,12 +69,11 @@ const catalog = [
       { size: "IV / X-Large", chest: '50"', length: '28.5"', sleeve: '24.5"' },
     ],
     shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
-      "Dense 400 GSM jersey body",
-      "90/10 super-combed cotton blend",
-      "Derby knit hem and cuffs",
-      "Relaxed drop-shoulder drape",
+      "400 GSM heathered terry shell",
+      "90/10 cotton-poly blend with pre-shrunk stability",
+      "Derby-knit hem and cuffs to keep the drape disciplined",
     ],
   },
 
@@ -100,7 +98,7 @@ const catalog = [
       "/products/black-hoodie-4.png",
     ],
     details:
-      "An oversized unisex sweatshirt built on a dense 400 GSM super-combed cotton terry with a 90% cotton, 10% polyester build for quiet resilience. Pre-shrunk, bio-washed, and finished with derby rib at the hem and cuffs to hold the drop-shoulder line through wear. Cut to drape easy over tees or on its own. An okaycastle build.",
+      "A unisex sweatshirt cut oversized to slip over tees or sit close on skin. The handfeel stays velvety with a muted sheen while the chest art whispers. It moves easily from rehearsal rooms to dinners in the city.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -110,14 +108,11 @@ const catalog = [
       { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
     ],
     shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
-      "Unisex oversized sweatshirt",
       "400 GSM super-combed terry body",
-      "90% cotton / 10% polyester build",
-      "Pre-shrunk and bio-washed for longevity",
-      "Derby ribbed hem and cuffs",
-      "Relaxed drop-shoulder drape",
+      "90/10 cotton-poly knit, pre-shrunk and bio-washed",
+      "Derby rib hem and cuffs anchoring the oversized drop",
     ],
   },
 
@@ -137,7 +132,7 @@ const catalog = [
     photo: "/products/red-sweatshirt.png",
     photos: ["/products/red-sweatshirt.png"],
     details:
-      "A unisex oversized sweatshirt cut from a 400 GSM super-combed cotton terry with a 90% cotton, 10% polyester composition for structure and warmth. Pre-shrunk and bio-washed for a stable, broken-in feel from first wear, finished with derby rib at the hem and cuffs to steady the drop-shoulder frame. Built as a daily layer with a clean, relaxed drape. An okaycastle build.",
+      "The Palfrey block reimagined in heraldic red. The generous drape keeps its composure, sleeves collapse elegantly, and the color offers one confident accent against monochrome layers.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -147,14 +142,11 @@ const catalog = [
       { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
     ],
     shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
-      "Unisex oversized sweatshirt",
       "400 GSM super-combed terry body",
-      "90% cotton / 10% polyester composition",
-      "Pre-shrunk and bio-washed for comfort",
-      "Derby ribbed hem and cuffs",
-      "Relaxed drop-shoulder profile",
+      "90/10 cotton-poly knit with a bio-wash finish",
+      "Derby rib hem and cuffs to steady the relaxed drape",
     ],
   },
 
@@ -179,7 +171,7 @@ const catalog = [
       "/products/black-tshirt-4.png",
     ],
     details:
-      "An oversized unisex terry tee cut in a 260 GSM body with a 90% cotton, 10% polyester build. Pre-shrunk with a relaxed drop-shoulder block, looped inners for a soft interior, and a lycra ribbed neck that holds its line through wear. An okaycastle build.",
+      "A terry tee with a calm, boxy line that falls straight without clinging. The neckline keeps a tailored edge, sleeves land mid-bicep, and the body holds shape after long flights or late calls.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -189,14 +181,11 @@ const catalog = [
       { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
     ],
     shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
-      "Unisex terry oversized tee",
-      "260 GSM body with looped inners",
-      "90% cotton / 10% polyester",
-      "Pre-shrunk for consistent fit",
-      "Relaxed drop-shoulder profile",
-      "Lycra ribbed neck that holds shape",
+      "260 GSM terry body with soft looped interior",
+      "90/10 cotton-poly blend, pre-shrunk for consistency",
+      "Lycra rib neckline and drop-shoulder block that hold shape",
     ],
   },
 
@@ -221,7 +210,7 @@ const catalog = [
       "/products/white-tshirt-4.png",
     ],
     details:
-      "An oversized unisex terry tee cut in a 260 GSM body with a 90% cotton, 10% polyester build. Pre-shrunk with a relaxed drop-shoulder block, looped inners for a soft interior, and a lycra ribbed neck that holds its line through wear. An okaycastle build.",
+      "The same terry blueprint rendered in bone white. The shoulder drop relaxes the posture, the fabric swings softly with movement, and the collar stays poised season after season.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -231,14 +220,11 @@ const catalog = [
       { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
     ],
     shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
-      "Unisex terry oversized tee",
-      "260 GSM body with looped inners",
-      "90% cotton / 10% polyester",
-      "Pre-shrunk for consistent fit",
-      "Relaxed drop-shoulder profile",
-      "Lycra ribbed neck that holds shape",
+      "260 GSM terry body with soft looped interior",
+      "90/10 cotton-poly blend finished with a gentle bio-wash",
+      "Lycra rib neckline and relaxed drop-shoulder cut",
     ],
   },
 
@@ -262,7 +248,7 @@ const catalog = [
       "/products/black-sleeve.png",
     ],
     details:
-      "A unisex t-shirt with a loose, boxy silhouette crafted from 100% combed cotton in a 220 GSM bio-washed body. Built for comfort with a soft handfeel, long-lasting color hold, and a clean drape. Printed using sustainable water-based, toxin-free inks with a lower carbon footprint. Side-seamed for structure and durability.",
+      "A boxy tee bearing the Palfrey crest with a matte finish. The roomy cut still lands tidy at the hip, and the graphic feels like a modern relic from the castle stable.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -272,14 +258,11 @@ const catalog = [
       { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
     ],
     shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
-      "Unisex t-shirt with a loose, boxy fit",
-      "100% combed cotton — soft, breathable, durable",
-      "220 GSM bio-washed fabric",
-      "Sustainable water-based, toxin-free inks",
-      "Side-seamed construction for long-term structure",
-      "Clean drape and premium handfeel",
+      "220 GSM bio-washed 100% combed cotton body",
+      "Water-based, toxin-free Palfrey artwork",
+      "Side-seamed construction that locks the boxy drape",
     ],
   },
 
@@ -300,7 +283,7 @@ const catalog = [
       "/products/red-regular-tshirt-front.png",
     ],
     details:
-      "A unisex t-shirt with a loose, boxy silhouette crafted from 100% combed cotton in a 220 GSM bio-washed body. Built for comfort with a soft handfeel, long-lasting color hold, and a clean drape. Printed using sustainable water-based, toxin-free inks with a lower carbon footprint. Side-seamed for structure and durability.",
+      "A lighter tee in a deep merlot tone carrying the OC monogram. The silhouette stays relaxed yet polished so it pairs as easily with denim as with pressed trousers.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -310,14 +293,11 @@ const catalog = [
       { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
     ],
     shipping:
-      "All okaycastle pieces are made to order. Allow 7–14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
     highlights: [
-      "Unisex t-shirt with a loose, boxy fit",
-      "100% combed cotton — soft, breathable, durable",
-      "220 GSM bio-washed fabric",
-      "Sustainable water-based, toxin-free inks",
-      "Side-seamed construction for long-term structure",
-      "Clean drape and premium handfeel",
+      "220 GSM bio-washed 100% combed cotton body",
+      "Sustainable water-based application for the OC monogram",
+      "Side-seamed silhouette finished with double-needle hems",
     ],
   },
 ];

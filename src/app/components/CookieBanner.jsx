@@ -50,7 +50,7 @@ const CookieBanner = () => {
         <div className="flex flex-col gap-6 text-sm text-black sm:text-base">
           <div className="space-y-2 text-center sm:space-y-3">
             <p className="text-black uppercase">Cookie Notice</p>
-            <h3 className="text-2xl font-light">Okaycastle keeps things minimal.</h3>
+            <h3 className="text-2xl font-bold">Okaycastle keeps things minimal.</h3>
             <p className="text-black">
               We only store what is needed to remember this choice and keep the castle running smoothly.
               Pick the path that feels right, the experience stays the same either way.

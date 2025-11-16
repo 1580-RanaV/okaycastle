@@ -37,7 +37,7 @@ const BrandPage = () => {
           <p className="text-sm uppercase tracking-wide">Okaycastle</p>
           <h1
             id="brand-title"
-            className="mt-2 text-2xl font-normal text-black underline underline-offset-4 decoration-[1px]"
+            className="mt-2 text-2xl font-bold text-black underline underline-offset-4 decoration-[1px]"
           >
             Brand Notes & Studio Ethos
           </h1>
@@ -57,7 +57,7 @@ const BrandPage = () => {
         </section>
 
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Process, Start to Finish
           </h2>
           <p>
@@ -75,7 +75,7 @@ const BrandPage = () => {
         </section>
 
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Scale, Access, and Intent
           </h2>
           <p>
@@ -90,7 +90,7 @@ const BrandPage = () => {
         </section>
 
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             An Open Studio
           </h2>
           <p>

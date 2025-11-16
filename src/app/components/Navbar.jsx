@@ -31,6 +31,10 @@ export default function HeroText() {
   }
 
   const renderLabel = (label, href) => (isActive(href) ? `( ${label} )` : label)
+  const navClasses = (href, size = 'text-base') =>
+    `${size} tracking-normal text-black transition-opacity hover:opacity-60 ${
+      isActive(href) ? 'font-bold' : 'font-notch'
+    }`
 
   return (
     <>
@@ -65,7 +69,7 @@ export default function HeroText() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="text-base tracking-normal text-black transition-opacity hover:opacity-60"
+                  className={navClasses(item.href)}
                 >
                   {renderLabel(item.label, item.href)}
                 </Link>
@@ -94,7 +98,7 @@ export default function HeroText() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="text-base tracking-normal text-black transition-opacity hover:opacity-60"
+                  className={navClasses(item.href)}
                 >
                   {renderLabel(item.label, item.href)}
                 </Link>
@@ -137,7 +141,7 @@ export default function HeroText() {
                       <Link
                         href={item.href}
                         onClick={closeMenu}
-                        className="block text-lg tracking-normal text-black transition-opacity hover:opacity-60"
+                        className={navClasses(item.href, 'block text-lg')}
                       >
                         {renderLabel(item.label, item.href)}
                       </Link>

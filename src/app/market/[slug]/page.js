@@ -5,7 +5,9 @@ import { notFound } from 'next/navigation'
 import Navbar from '@/app/components/Navbar'
 import Footer from '@/app/components/Footer'
 import ProductAccordions from '@/app/components/ProductAccordions'
-import { getProductBySlug, getProductSlugs, getReservationStatus } from '@/data/products'
+import NotifyModalTrigger from '@/app/components/NotifyModalTrigger'
+import LoadingWatcher from '@/app/components/LoadingWatcher'
+import { getProductBySlug, getProductSlugs } from '@/data/products'
 
 const RESERVATION_LINK = 'https://wa.me/15551234567' // replace with your studio line
 
@@ -75,8 +77,8 @@ export default async function ProductPage({ params }) {
   if (!product) {
     notFound()
   }
-  const reservationStatus = getReservationStatus(product)
   const canReserve = product.onSale && product.reservationsOpen
+  const purchaseStatusLabel = canReserve ? 'Reservations open via WhatsApp' : 'Out of stock'
   const galleryImages = product.photos?.length ? product.photos : [product.photo]
   const galleryConfig = getGalleryConfig(galleryImages.length)
 
@@ -102,6 +104,7 @@ export default async function ProductPage({ params }) {
 
   return (
     <div className="bg-white text-black">
+      <LoadingWatcher sources={galleryImages} />
       <Navbar />
 
       <main className="mx-auto max-w-6xl px-4 pb-24 pt-12 text-black sm:px-8 lg:px-10">
@@ -165,49 +168,45 @@ export default async function ProductPage({ params }) {
 
           <div className="space-y-8">
             <div className="space-y-3 text-black">
-              <p className="text-base">{reservationStatus}</p>
-              <h1 className="text-3xl font-normal tracking-tight text-black sm:text-4xl">{product.title}</h1>
+              <p className="text-xs uppercase tracking-[0.4em] text-black/60">
+                Buying / {purchaseStatusLabel}
+              </p>
+              <h1 className="text-3xl font-bold tracking-tight text-black sm:text-4xl">{product.title}</h1>
               <p className="text-xs uppercase tracking-[0.3em] text-black">Ref: {product.id}</p>
-              <p className="text-lg text-black">{formatPrice(product.price, product.currency)}</p>
+              <p className="text-lg font-bold text-black">{formatPrice(product.price, product.currency)}</p>
             </div>
 
             <p className="text-base leading-relaxed text-black">{product.details}</p>
 
             {product.highlights?.length > 0 && (
-              <ul className="space-y-2 text-sm text-black">
-                {product.highlights.map((highlight) => (
+              <ul className="space-y-1 text-black">
+                {product.highlights.map((highlight, index) => (
                   <li
                     key={highlight}
-                    className="flex items-center gap-3 text-black"
+                    className="flex items-baseline gap-4 text-black"
                   >
-                    <span className="h-px flex-1 bg-black/30" />
-                    <span className="text-base">{highlight}</span>
+                    <span className="text-[11px] font-medium uppercase tracking-[0.4em] text-black/45">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <span className="text-base leading-relaxed text-black">{highlight}</span>
                   </li>
                 ))}
               </ul>
             )}
 
             {canReserve ? (
-              <div className="space-y-3 text-sm text-black">
+              <div>
                 <a
                   href={RESERVATION_LINK}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-3 text-black underline underline-offset-4 hover:opacity-70"
+                  className="block border border-black px-6 py-3 text-center text-sm font-medium uppercase tracking-[0.35em] text-black transition-all duration-200 hover:bg-black hover:text-white rounded-none"
                 >
                   Reserve via WhatsApp
-                  <span>&rarr;</span>
                 </a>
-                <p className="text-xs text-black">
-                  All reservations are confirmed one-on-one. No carts, no instant checkout.
-                </p>
               </div>
             ) : (
-              <div className="rounded border border-black p-4 text-sm text-center leading-relaxed text-black">
-                {product.onSale
-                  ? 'Reservations are currently closed / waitlist only. Reach out to the castle to be notified for the next drop.'
-                  : 'Get notified'}
-              </div>
+              <NotifyModalTrigger productTitle={product.title} />
             )}
 
             <ProductAccordions sections={accordionSections} />

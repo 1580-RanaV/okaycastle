@@ -32,37 +32,31 @@ const Footer = () => {
         {/* Top Border + Padding */}
         <div className="border-t border-black/10 pt-10 sm:pt-12 md:pt-14 lg:pt-16 pb-10 sm:pb-12 md:pb-16">
           {/* Main Grid */}
-          <div className="grid gap-10 sm:gap-12 md:gap-14 lg:gap-16 md:grid-cols-[1.2fr_1.1fr] lg:grid-cols-[1.4fr_1.2fr_0.9fr] items-start">
+          <div className="grid gap-12 sm:gap-14 lg:gap-16 md:grid-cols-[1.2fr_1.1fr] lg:grid-cols-[1.4fr_1.2fr_0.9fr] items-start">
             {/* About Section */}
             <section className="space-y-4 sm:space-y-5 text-sm sm:text-base">
-              <p className="text-black">
+              <p className="text-black font-bold">
                 OKAYCASTLE
               </p>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-normal tracking-tight">
+              <h2 className="text-lg sm:text-xl md:text-2xl tracking-tight">
                 A casual uniform with a quiet, luxe finish.
               </h2>
               <p className="mt-2 text-xs sm:text-sm md:text-base leading-relaxed text-black">
-                Okaycastle is a micro studio in love with essentials. Limited tees, sweatshirts, and hoodies
-                are cut, dyed, and finished in-house, pairing an easygoing fit with gallery-level detailing.
-              </p>
-              <p className="text-xs sm:text-sm md:text-base leading-relaxed text-black">
-                Drops stay small so every seam gets a human touch. The aim is a personal uniform that reads
-                minimal but still feels collected.
+                Okaycastle is a one-person studio shaping tees, sweats, and hoods in very small numbers. I sketch,
+                dye, and finish every piece inside the castle, pacing each drop through WhatsApp reservations so the
+                wardrobe stays minimal, collected, and a little bit medieval.
               </p>
             </section>
 
             {/* Subscribe Section */}
-            <section className="md:px-4 lg:px-6">
+            <section>
               <div className="space-y-4 sm:space-y-5">
-                <p className="text-black">
+                <p className="text-black font-bold">
                   CASTLE MISSIVES
                 </p>
-                <h3 className="text-lg sm:text-xl md:text-2xl font-normal tracking-tight">
-                  Receive atelier notes and reserve windows.
+                <h3 className="text-lg sm:text-xl md:text-2xl tracking-tight">
+                  Receive atelier notes and reserve windows. Quiet, occasional letters about palette tests, capsule previews, and open slots for WhatsApp reservations.
                 </h3>
-                <p className="text-xs sm:text-sm md:text-base text-black leading-relaxed">
-                  Quiet, occasional letters about palette tests, capsule previews, and open slots for WhatsApp reservations.
-                </p>
 
                 <form
                   onSubmit={handleSubscribe}
@@ -111,11 +105,8 @@ const Footer = () => {
             </section>
 
             {/* Links Section */}
-            <nav
-              className="mt-2 md:mt-0"
-              aria-label="Footer links"
-            >
-              <p className="text-black mb-4 sm:mb-5">
+            <nav aria-label="Footer links">
+              <p className="text-black font-bold mb-4 sm:mb-5">
                 MAP
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-2 gap-y-3 sm:gap-y-4 gap-x-6 text-sm sm:text-base">

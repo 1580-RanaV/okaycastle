@@ -6,7 +6,7 @@ const AccordionRow = ({ id, label, content, defaultOpen = false }) => {
   const [open, setOpen] = useState(defaultOpen)
 
   return (
-    <div className="border-b border-black/15">
+    <div className="">
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
@@ -14,7 +14,7 @@ const AccordionRow = ({ id, label, content, defaultOpen = false }) => {
         aria-expanded={open}
         aria-controls={`${id}-panel`}
       >
-        <span className="text-base font-normal tracking-wide">{label}</span>
+        <span className="text-base font-bold uppercase tracking-[0.35em]">{label}</span>
         <span
           className={`text-xl font-light transition-transform duration-300 ${
             open ? 'rotate-45 text-black' : 'text-black/60'
@@ -43,7 +43,7 @@ const ProductAccordions = ({ sections }) => {
   if (!sections?.length) return null
 
   return (
-    <div className="border-t border-black/15">
+    <div className="">
       {sections.map((section, index) => (
         <AccordionRow
           key={section.id}

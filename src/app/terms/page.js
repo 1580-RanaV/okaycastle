@@ -16,7 +16,7 @@ const Terms = () => {
         <header className="mb-8">
           <h1
             id="terms-title"
-            className="text-2xl font-normal text-black underline underline-offset-4 decoration-[1px]"
+            className="text-2xl font-bold text-black underline underline-offset-4 decoration-[1px]"
           >
             Okaycastle -- Studio Terms, Returns, and Policies
           </h1>
@@ -34,7 +34,7 @@ const Terms = () => {
 
         {/* Reservation Model */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Reservation Model (WhatsApp Only)
           </h2>
           <p>
@@ -63,7 +63,7 @@ const Terms = () => {
 
         {/* Eligibility */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Eligibility, Limits, and Refusals
           </h2>
           <p>
@@ -79,7 +79,7 @@ const Terms = () => {
 
         {/* Garment Variations */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Garments, Materials, and Variations
           </h2>
           <p>
@@ -95,7 +95,7 @@ const Terms = () => {
 
         {/* Pricing */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Pricing and Payment
           </h2>
           <ul className="list-disc space-y-2 pl-6">
@@ -108,7 +108,7 @@ const Terms = () => {
 
         {/* Shipping */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Shipping and Delivery
           </h2>
           <ul className="list-disc space-y-2 pl-6">
@@ -127,7 +127,7 @@ const Terms = () => {
 
         {/* Returns */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Returns, Adjustments, and Repairs
           </h2>
           <p>
@@ -158,7 +158,7 @@ const Terms = () => {
 
         {/* Intellectual Property */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Creative Assets and Usage
           </h2>
           <p>
@@ -169,7 +169,7 @@ const Terms = () => {
 
         {/* Communication */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Communication Pace
           </h2>
           <p>
@@ -180,7 +180,7 @@ const Terms = () => {
 
         {/* Support */}
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Support the Studio
           </h2>
           <p>

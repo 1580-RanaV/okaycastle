@@ -26,6 +26,21 @@
   font-display: swap;
 }
 
+.font-notch {
+  font-family: 'font-notch', Arial, Helvetica, sans-serif;
+}
+
+@font-face {
+  font-family: 'font-bold';
+  src: url('/font/stack-bold.woff') format('woff');
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-bold {
+  font-family: 'font-bold', Arial, Helvetica, sans-serif;
+}
+
 /* Base text + font */
 html,
 body {
@@ -36,7 +51,7 @@ body {
   line-height: 1.4;
   margin: 0;
   padding: 0;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.4px;
   text-transform: uppercase;
 }
 
@@ -44,7 +59,7 @@ body {
 * {
   font-size: 0.85rem !important;
   box-sizing: border-box;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.4px;
   text-transform: uppercase;
 }
 
@@ -56,10 +71,6 @@ body {
   scrollbar-width: none;
   -ms-overflow-style: none;
 } */
-
-.font-notch {
-  font-family: 'font-notch', Arial, Helvetica, sans-serif;
-}
 
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
@@ -75,4 +86,17 @@ img {
   -webkit-user-drag: none;  /* Disable drag in WebKit browsers */
   user-select: none;        /* Prevent selecting images as text */
   pointer-events: none;     /* Disable clicks on the img itself */
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 1.5s ease-in-out infinite;
 }

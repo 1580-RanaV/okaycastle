@@ -31,7 +31,7 @@ const PrivacyPage = () => {
           <p className="">Okaycastle Studio</p>
           <h1
             id="privacy-title"
-            className="text-2xl font-normal text-black underline underline-offset-4 decoration-[1px]"
+            className="text-2xl font-bold text-black underline underline-offset-4 decoration-[1px]"
           >
             Privacy and Cookie Notes
           </h1>
@@ -43,7 +43,7 @@ const PrivacyPage = () => {
         </header>
 
         <section className="space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             What We Collect
           </h2>
           <p>
@@ -58,7 +58,7 @@ const PrivacyPage = () => {
         </section>
 
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Cookies and Local Storage
           </h2>
           <p>
@@ -80,7 +80,7 @@ const PrivacyPage = () => {
         </section>
 
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Your Rights
           </h2>
           <p>
@@ -97,7 +97,7 @@ const PrivacyPage = () => {
         </section>
 
         <section className="mt-10 space-y-4 leading-relaxed">
-          <h2 className="text-xl font-normal text-black underline underline-offset-4 decoration-[1px]">
+          <h2 className="text-xl font-bold text-black underline underline-offset-4 decoration-[1px]">
             Updates and Contact
           </h2>
           <p>
