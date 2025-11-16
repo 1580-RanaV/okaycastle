@@ -17,9 +17,12 @@ const MARKET_ORDER = [
   'obsidian-marl-hoodie',
   'black-castlehorse-sweatshirt',
   'red-sweatshirt',
+  'oc-zipup-hoodie',
+  'destrier-zipup-hoodie',
   'black-core-tshirt',
   'white-core-tshirt',
   'horse-at-castle-tshirt',
+  'oc-resorts-tshirt',
   'red-regular-tshirt',
 ]
 

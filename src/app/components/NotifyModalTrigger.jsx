@@ -79,12 +79,13 @@ const NotifyModalTrigger = ({ productTitle }) => {
       </button>
 
       {isOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-white/60 backdrop-blur-sm px-4 py-8"
-          onClick={closeModal}
-        >
+        <div className="fixed inset-0 z-50 flex items-center justify-center px-4 py-8">
           <div
-            className="relative w-full max-w-md bg-white px-8 py-8 shadow-[0_25px_60px_rgba(0,0,0,0.08)] text-black"
+            className="absolute inset-0 bg-white/75 backdrop-blur-lg"
+            onClick={closeModal}
+          />
+          <div
+            className="relative z-10 w-full max-w-md bg-white px-8 py-8 shadow-[0_25px_60px_rgba(0,0,0,0.08)] text-black"
             onClick={(event) => event.stopPropagation()}
           >
             <button

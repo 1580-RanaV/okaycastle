@@ -11,7 +11,7 @@ const LEFT_NAV_ITEMS = [
 ]
 
 const RIGHT_NAV_ITEMS = [
-  { href: '/journal', label: 'Journal' },
+  { href: '/gallery', label: 'gallery' },
   { href: '/terms', label: 'Terms' },
 ]
 

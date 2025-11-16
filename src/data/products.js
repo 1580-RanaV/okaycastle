@@ -1,7 +1,7 @@
 const catalog = [
   // Black hoodie
   {
-    id: "OCBH01",
+    id: "QZLNYA",
     slug: "obsidian-hoodie",
     title: "Monogram heavyweight cotton hoodie in black",
     price: 22490,
@@ -20,7 +20,7 @@ const catalog = [
       "/products/black-hoodie-4.png",
     ],
     details:
-      "A structured hood with a sculpted drop shoulder that stays composed through travel. Panel seams skim the torso, the body falls with a calm drape, and the interior keeps warmth without bulk. Built as the Okaycastle uniform for late nights and first flights.",
+      "Monogram heavyweight cotton hoodie in black from Okaycastle.",
     informationCare:
       "Store flat to preserve the sculpted hood. Machine wash cold with similar colors and dry away from direct light. Do not tumble and avoid ironing the print.",
     sizeChart: [
@@ -40,7 +40,7 @@ const catalog = [
 
   // Grey hoodie
   {
-    id: "OCGH01",
+    id: "MVTKRD",
     slug: "obsidian-marl-hoodie",
     title: "twin Monogram cotton hoodie in grey",
     price: 22490,
@@ -59,7 +59,7 @@ const catalog = [
       "/products/grey-hoodie-4.png",
     ],
     details:
-      "A heathered shell with a chalky marl surface paired with clean lines. The hood sits high yet relaxed, sleeves arc softly, and the body reads collected without shouting. Made for the days when the studio feels like sanctuary.",
+      "twin Monogram cotton hoodie in grey from Okaycastle.",
     informationCare:
       "Store flat to preserve the sculpted hood. Machine wash cold with similar colors and dry away from direct light. Do not tumble and avoid ironing the print.",
     sizeChart: [
@@ -79,7 +79,7 @@ const catalog = [
 
   // Black sweatshirt
   {
-    id: "OCBS01",
+    id: "HPJSCU",
     slug: "black-castlehorse-sweatshirt",
     title: "Destrier heavyweight cotton full sleeves Sweatshirt in black",
     price: 18390,
@@ -98,7 +98,7 @@ const catalog = [
       "/products/black-hoodie-4.png",
     ],
     details:
-      "A unisex sweatshirt cut oversized to slip over tees or sit close on skin. The handfeel stays velvety with a muted sheen while the chest art whispers. It moves easily from rehearsal rooms to dinners in the city.",
+      "Destrier heavyweight cotton full sleeves Sweatshirt in black from Okaycastle.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -118,7 +118,7 @@ const catalog = [
 
   // Red sweatshirt
   {
-    id: "OCRS01",
+    id: "LXFRQA",
     slug: "red-sweatshirt",
     title: "Destrier heavyweight cotton full sleeves Sweatshirt in red",
     price: 18390,
@@ -132,7 +132,7 @@ const catalog = [
     photo: "/products/red-sweatshirt.png",
     photos: ["/products/red-sweatshirt.png"],
     details:
-      "The Destrier block reimagined in heraldic red. The generous drape keeps its composure, sleeves collapse elegantly, and the color offers one confident accent against monochrome layers.",
+      "Destrier heavyweight cotton full sleeves Sweatshirt in red from Okaycastle.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -152,7 +152,7 @@ const catalog = [
 
   // Black tshirt
   {
-    id: "OCBT01",
+    id: "NSBDWG",
     slug: "black-core-tshirt",
     title: "Monogram pure french terry cotton heavyweight T-shirt in black",
     price: 22990,
@@ -171,7 +171,7 @@ const catalog = [
       "/products/black-tshirt-4.png",
     ],
     details:
-      "A french terry cotton t-shirt with a calm, boxy line that falls straight without clinging. The neckline keeps a tailored edge, sleeves land at elbows, and the body holds shape after long flights or late calls.",
+      "Monogram pure french terry cotton heavyweight T-shirt in black from Okaycastle.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -191,7 +191,7 @@ const catalog = [
 
   // White tshirt
   {
-    id: "OCWT01",
+    id: "TVQHME",
     slug: "white-core-tshirt",
     title: "Monogram pure french terry cotton heavyweight T-shirt in white",
     price: 22990,
@@ -210,7 +210,7 @@ const catalog = [
       "/products/white-tshirt-4.png",
     ],
     details:
-      "The same terry blueprint rendered in pure prestine white. The shoulder drop relaxes the posture, the fabric swings softly with movement, and the collar stays poised season after season.",
+      "Monogram pure french terry cotton heavyweight T-shirt in white from Okaycastle.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -229,7 +229,7 @@ const catalog = [
   },
 
   {
-    id: "OCHT01",
+    id: "CJPRKU",
     slug: "horse-at-castle-tshirt",
     title: "Destrier pure french terry cotton heavyweight T-shirt in black",
     price: 22990,
@@ -248,7 +248,7 @@ const catalog = [
       "/products/black-sleeve.png",
     ],
     details:
-      "A boxy tee bearing the Destrier crest with a matte finish. The roomy cut still lands tidy at the hip, and the graphic feels like a modern relic from the castle stable. large chest print.",
+      "Destrier pure french terry cotton heavyweight T-shirt in black from Okaycastle.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -267,7 +267,7 @@ const catalog = [
   },
 
   {
-    id: "OCHT01",
+    id: "ZMBXLA",
     slug: "red-regular-tshirt",
     title: "OC pure cotton loose and boxy fit T-shirt in red",
     price: 12990,
@@ -283,7 +283,7 @@ const catalog = [
       "/products/red-regular-tshirt-front.png",
     ],
     details:
-      "A lighter tee in a deep merlot tone carrying the OC monogram. The silhouette stays relaxed yet polished so it pairs as easily with denim as with pressed trousers.",
+      "OC pure cotton loose and boxy fit T-shirt in red from Okaycastle.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -303,7 +303,7 @@ const catalog = [
 
   //RESORTS TSHIRT
   {
-    id: "OCLR01",
+    id: "RYTSQN",
     slug: "oc-resorts-tshirt",
     title: "castle resorts pure french terry cotton heavyweight t-shirt in black",
     price: 12990,
@@ -319,7 +319,7 @@ const catalog = [
       "/products/resorts-tshirt.png",
     ],
     details:
-      "A heavyweight t-shirt a proof of residing at the castle's luxury resorts, simple, yet elegant.",
+      "castle resorts pure french terry cotton heavyweight t-shirt in black from Okaycastle.",
     informationCare:
       "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
     sizeChart: [
@@ -336,6 +336,79 @@ const catalog = [
       "high Lycra rib neckline and drop-shoulder block that hold shape",
     ],
   },
+
+  //RESORTS TSHIRT
+  {
+    id: "KDWGJP",
+    slug: "oc-zipup-hoodie",
+    title: "Monogram embroidery heavyweight cotton zipup jacket with hood in black",
+    price: 15990,
+    currency: "INR",
+    onSale: false,
+    reservationsOpen: false,
+    palette: {
+      name: "Obsidian black",
+      color: "#0b0b0c",
+    },
+    photo: "/products/zipup-hoodie.png",
+    photos: [
+      "/products/zipup-hoodie.png",
+      "/products/zip-back.png",
+    ],
+    details:
+      "Monogram embroidery heavyweight cotton zipup jacket with hood in black from Okaycastle.",
+    informationCare:
+      "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the embroidery areas.",
+    sizeChart: [
+      { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
+      { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
+      { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
+      { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
+    ],
+    shipping:
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+    highlights: [
+      "400 GSM heavyweight super combed zipup hoodie with hood.",
+      "90:10 cotton and polyster, pre-shrunk for consistency.",
+      "metal zipper and derby ribbed hem and cuffs.",
+    ],
+  },
+
+  {
+    id: "KDWGJP",
+    slug: "destrier-zipup-hoodie",
+    title: "Monogram embroidery heavyweight cotton zipup jacket with hood in black",
+    price: 15990,
+    currency: "INR",
+    onSale: false,
+    reservationsOpen: false,
+    palette: {
+      name: "Obsidian black",
+      color: "#0b0b0c",
+    },
+    photo: "/products/print-zip-front.png",
+    photos: [
+      "/products/print-zip-front.png",
+      "/products/zip-back.png",
+    ],
+    details:
+      "destrier large print heavyweight cotton zipup jacket with hood in black from Okaycastle.",
+    informationCare:
+      "Machine wash cold with similar colors. Do not bleach. Line dry in shade and avoid direct heat. Do not tumble. Iron inside out, avoiding the printed areas.",
+    sizeChart: [
+      { size: "I / Small", chest: '43"', length: '26"', sleeve: '23"' },
+      { size: "II / Medium", chest: '45"', length: '26.5"', sleeve: '23.5"' },
+      { size: "III / Large", chest: '47"', length: '27"', sleeve: '24"' },
+      { size: "IV / X-Large", chest: '49"', length: '27.5"', sleeve: '24.5"' },
+    ],
+    shipping:
+      "All okaycastle pieces are made to order. Allow 7-14 days for your build to depart the studio. Shipped exclusively through trusted courier partners.",
+    highlights: [
+      "400 GSM heavyweight super combed zipup hoodie with hood.",
+      "90:10 cotton and polyster, pre-shrunk for consistency.",
+      "metal zipper and derby ribbed hem and cuffs.",
+    ],
+  },
 ];
 
 // explicit order: black hoodie, grey hoodie, black sweatshirt, red sweatshirt,
@@ -349,6 +422,9 @@ const defaultOrder = [
   "white-core-tshirt",
   "horse-at-castle-tshirt",
   "red-regular-tshirt",
+  "oc-resorts-tshirt",
+  "oc-zipup-hoodie",
+  "destrier-zipup-hoodie",
 ];
 
 export const products = catalog;

@@ -6,7 +6,7 @@ import Link from 'next/link'
 const FOOTER_LINKS = [
   { href: '/studio', label: 'CASTLE' },
   { href: '/market', label: 'MARKET' },
-  { href: '/journal', label: 'JOURNAL' },
+  { href: '/gallery', label: 'gallery' },
   { href: '/terms', label: 'Terms' },
 ]
 
