@@ -34,12 +34,11 @@ const BrandPage = () => {
 
       <main className="mx-auto max-w-[900px] px-6 py-12 text-black" aria-labelledby="brand-title">
         <header className="mb-8">
-          <p className="text-sm uppercase tracking-wide">Okaycastle</p>
           <h1
             id="brand-title"
             className="mt-2 text-2xl font-notch text-black underline underline-offset-4 decoration-[1px]"
           >
-            Brand Notes & Studio Ethos
+            OKAYCASTLE Brand Notes & Studio Ethos
           </h1>
         </header>
 

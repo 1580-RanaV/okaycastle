@@ -5,6 +5,12 @@ import Navbar from '@/app/components/Navbar'
 import Footer from '@/app/components/Footer'
 import { orderProducts, getReservationStatus } from '@/data/products'
 
+export const metadata = {
+  title: "OKAYCASTLE MARKETPLACE | TOPS",
+  description:
+    "OKAYCASTLE is a small-batch studio crafting casual-luxury layers by hand, released via WhatsApp reservations.",
+};
+
 // Product order listing
 const MARKET_ORDER = [
   'obsidian-hoodie',

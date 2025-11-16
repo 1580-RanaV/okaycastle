@@ -4,10 +4,10 @@ import { useState } from 'react'
 import Link from 'next/link'
 
 const FOOTER_LINKS = [
-  { href: '/studio', label: 'About the castle' },
-  { href: '/market', label: 'Marketplace' },
-  { href: '/journal', label: 'Journal' },
-  { href: '/terms', label: 'Terms of everything' },
+  { href: '/studio', label: 'CASTLE' },
+  { href: '/market', label: 'MARKET' },
+  { href: '/journal', label: 'JOURNAL' },
+  { href: '/terms', label: 'Terms' },
 ]
 
 const Footer = () => {
