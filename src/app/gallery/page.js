@@ -3,7 +3,6 @@
 import Image from 'next/image'
 import Navbar from '@/app/components/Navbar'
 
-import Footer from '@/app/components/Footer'
 import LoadingWatcher from '@/app/components/LoadingWatcher'
 
 export default function Gallery() {
@@ -33,7 +32,16 @@ export default function Gallery() {
           />
         </div>
 
-        <Footer />
+        <div className="w-full">
+          <Image
+            src="/gallery-2.png"
+            alt="Okaycastle studio lookbook"
+            width={1400}
+            height={1900}
+            priority
+            className="h-auto w-full object-cover"
+          />
+        </div>
       </div>
     </section>
     </>

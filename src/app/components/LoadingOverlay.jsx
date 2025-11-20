@@ -102,7 +102,7 @@ export const LoadingOverlayProvider = ({ children }) => {
         }`}
       >
         <Image
-          src="/loading-logo.png"
+          src="/navbar-logo.png"
           alt="Okaycastle loading mark"
           width={140}
           height={140}
@@ -112,7 +112,7 @@ export const LoadingOverlayProvider = ({ children }) => {
         <div className="mt-6 h-[2px] w-28 overflow-hidden bg-black/10">
           <span className="block h-full w-1/2 bg-black/70 animate-shimmer" />
         </div>
-        <p className="mt-4 text-[11px] tracking-[0.4em] text-black/50">OKAYCASTLE</p>
+        {/* <p className="mt-4 text-[11px] tracking-[0.4em] text-black/50">OKAYCASTLE</p> */}
       </div>
     </LoadingOverlayContext.Provider>
   )

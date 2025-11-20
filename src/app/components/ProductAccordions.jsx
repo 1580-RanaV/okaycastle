@@ -10,7 +10,7 @@ const AccordionRow = ({ id, label, content, defaultOpen = false }) => {
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
-        className="flex w-full items-center justify-between gap-6 py-5 text-left text-black transition-colors hover:text-black/70"
+        className="flex w-full items-center justify-between gap-6 py-5 text-left text-black"
         aria-expanded={open}
         aria-controls={`${id}-panel`}
       >

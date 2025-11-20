@@ -2,8 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 import Navbar from '@/app/components/Navbar'
-import Footer from '@/app/components/Footer'
-import { orderProducts, getReservationStatus } from '@/data/products'
+import { orderProducts } from '@/data/products'
 
 export const metadata = {
   title: "OKAYCASTLE MARKETPLACE | TOPS",
@@ -11,101 +10,49 @@ export const metadata = {
     "OKAYCASTLE is a small-batch studio crafting casual-luxury layers by hand, released via WhatsApp reservations.",
 };
 
-// Product order listing
-const MARKET_ORDER = [
-  'obsidian-hoodie',
-  'obsidian-marl-hoodie',
-  'black-castlehorse-sweatshirt',
-  'red-sweatshirt',
-  'oc-zipup-hoodie',
-  'destrier-zipup-hoodie',
-  'black-core-tshirt',
-  'white-core-tshirt',
-  'horse-at-castle-tshirt',
-  'oc-resorts-tshirt',
-  'red-regular-tshirt',
-]
-
-const formatPrice = (price, currency = 'INR') =>
-  new Intl.NumberFormat('en-IN', {
-    style: 'currency',
-    currency,
-    minimumFractionDigits: 0,
-  }).format(price)
-
 export default function MarketPage() {
-  const products = orderProducts(MARKET_ORDER)
+  const products = orderProducts()
 
   return (
     <div className="bg-white text-black">
       <Navbar />
 
-      <main className="mx-auto max-w-7xl px-6 pb-32 pt-12 sm:px-12 lg:px-16 lg:pt-20">
-        {/* HERO SECTION */}
-        {/* <section className="mb-20 space-y-8">
-          <div className="space-y-4">
-            <p className="text-xs tracking-[0.25em] text-black font-light">
-              Okaycastle Market
-            </p>
-            <h1 className="max-w-4xl text-4xl font-light tracking-tight text-black sm:text-5xl lg:text-6xl leading-[1.1]">
-              Reservation layers. Zero-cart, fully human.
-            </h1>
-          </div>
-          <p className="max-w-2xl text-base leading-relaxed text-black font-light sm:text-lg">
-            Every garment below is released in 32 units or fewer. Arrange private fitting calls, confirm sizing, and lock
-            in a WhatsApp reservation. We do not offer instant checkout; every order is finished person-to-person.
-          </p>
-        </section> */}
-
-        {/* PRODUCT GRID */}
-        <section className="grid grid-cols-2 gap-x-8 gap-y-20 sm:gap-x-12 sm:gap-y-24 lg:grid-cols-3 xl:grid-cols-4">
+      <main className="mx-auto max-w-6xl px-6 pb-28 pt-16 sm:px-10 lg:px-12">
+        <section className="grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           {products.map((product, index) => (
             <Link
               key={product.slug}
               href={`/market/${product.slug}`}
-              className="flex w-full flex-col gap-5"
+              className="group flex flex-col gap-4"
             >
-              {/* PRODUCT IMAGE */}
-              <div className="relative aspect-[2/3] w-full overflow-hidden bg-neutral-50">
+              <div className="relative aspect-[3/4] w-full overflow-hidden">
                 <Image
-                  src={product.photo}
-                  alt={product.title}
+                  src={product.images.front}
+                  alt={`${product.title} front`}
                   fill
-                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                  className="object-cover"
-                  priority={index < 4}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover transition duration-500 group-hover:opacity-0"
+                  priority={index < 3}
                 />
+                {product.images.back && (
+                  <Image
+                    src={product.images.back}
+                    alt={`${product.title} back`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover opacity-0 transition duration-500 group-hover:opacity-100"
+                  />
+                )}
               </div>
 
-              {/* PRODUCT INFO BLOCK */}
-              <div className="space-y-3">
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex-1 space-y-1.5">
-                    <h2 className="text-sm font-normal tracking-tight text-black leading-snug">
-                      {product.title}
-                    </h2>
-                    {/* <p className="text-sm font-light text-black">
-                      {formatPrice(product.price, product.currency)}
-                    </p> */}
-                  </div>
-
-                  {product.palette && (
-                    <div className="pt-0.5">
-                      <span
-                        className="block h-4 w-4 border border-black/10"
-                        style={{ backgroundColor: product.palette.color }}
-                        aria-label={`Color: ${product.palette.name || 'Product color'}`}
-                      />
-                    </div>
-                  )}
-                </div>
+              <div className="text-center">
+                <p className="text-sm font-medium uppercase tracking-[0.4em]">{product.title}</p>
               </div>
             </Link>
           ))}
         </section>
       </main>
 
-      <Footer />
     </div>
   )
 }

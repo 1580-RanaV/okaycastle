@@ -73,7 +73,7 @@ const NotifyModalTrigger = ({ productTitle }) => {
       <button
         type="button"
         onClick={openModal}
-        className="w-full border border-black px-6 py-3 text-center text-sm font-medium uppercase tracking-[0.35em] text-black transition-all duration-200 hover:bg-black hover:text-white rounded-none"
+        className="w-full border border-black px-6 py-3 text-center text-sm font-medium uppercase tracking-[0.35em] text-black rounded-none"
       >
         Get notified
       </button>
@@ -91,7 +91,7 @@ const NotifyModalTrigger = ({ productTitle }) => {
             <button
               type="button"
               onClick={closeModal}
-              className="absolute right-6 top-6 text-xl leading-none text-black/80 transition-opacity hover:opacity-60"
+            className="absolute right-6 top-6 text-xl leading-none text-black/80"
               aria-label="Close pop-up"
             >
               &times;
@@ -127,7 +127,7 @@ const NotifyModalTrigger = ({ productTitle }) => {
                 </div>
                 <button
                   type="submit"
-                  className="text-3xl leading-none transition-transform duration-200 hover:translate-x-1"
+                  className="text-3xl leading-none"
                   aria-label="Submit email"
                 >
                   &rarr;

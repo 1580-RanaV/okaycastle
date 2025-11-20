@@ -68,7 +68,7 @@ const ProductGallery = ({ images = [], title }) => {
               type="button"
               aria-label="Previous image"
               onClick={() => goTo(-1)}
-              className="absolute left-3 top-1/2 -translate-y-1/2 border border-black/30 bg-white px-3 py-2 text-lg text-black transition hover:bg-white"
+              className="absolute left-3 top-1/2 -translate-y-1/2 border border-black/30 bg-white px-3 py-2 text-lg text-black"
             >
               ‹
             </button>
@@ -76,7 +76,7 @@ const ProductGallery = ({ images = [], title }) => {
               type="button"
               aria-label="Next image"
               onClick={() => goTo(1)}
-              className="absolute right-3 top-1/2 -translate-y-1/2 border border-black/30 bg-white px-3 py-2 text-lg text-black transition hover:bg-white"
+              className="absolute right-3 top-1/2 -translate-y-1/2 border border-black/30 bg-white px-3 py-2 text-lg text-black"
             >
               ›
             </button>

@@ -60,25 +60,21 @@ const CookieBanner = () => {
             <button
               type="button"
               onClick={() => handleChoice('accepted')}
-              className="h-12 min-w-[160px] border border-black bg-black text-white transition hover:bg-white hover:text-black"
+              className="h-12 min-w-[160px] border border-black bg-black text-white"
             >
               Accept all
             </button>
             <button
               type="button"
               onClick={() => handleChoice('rejected')}
-              className="h-12 min-w-[160px] border border-black bg-white text-black transition hover:bg-black hover:text-white"
+              className="h-12 min-w-[160px] border border-black bg-white text-black"
             >
               Reject all
             </button>
           </div>
           <p className="text-center text-xs text-black/50">
             Review our{' '}
-            <a href="/privacy" className="underline underline-offset-4 hover:text-black">
-              privacy policy
-            </a>{' '}
-            and{' '}
-            <a href="/terms" className="underline underline-offset-4 hover:text-black">
+            <a href="/terms" className="text-black">
               terms
             </a>{' '}
             for more details.
