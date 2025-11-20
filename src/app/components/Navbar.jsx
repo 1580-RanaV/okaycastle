@@ -17,7 +17,7 @@ export default function Navbar() {
           alt="Okaycastle Studio"
           width={156}
           height={148}
-          className="h-40 w-auto object-contain"
+          className="h-40 w-auto object-contain drop-shadow-[0_8px_12px_rgba(0,0,0,0.18)]"
           priority
         />
       </Link>

@@ -3,7 +3,36 @@
 import { useState } from 'react'
 import Image from 'next/image'
 
-export default function ProductMediaCarousel({ images = [], title }) {
+const ArrowIcon = ({ direction = 'left' }) => (
+  <svg
+    width="18"
+    height="18"
+    viewBox="0 0 20 20"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    className="h-5 w-5"
+  >
+    {direction === 'left' ? (
+      <path
+        d="M12.5 4.5 7 10l5.5 5.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    ) : (
+      <path
+        d="M7.5 4.5 13 10l-5.5 5.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    )}
+  </svg>
+)
+
+export default function ProductMediaCarousel({ images = [], title, maxHeight = '70vh' }) {
   const frames = images.length ? images : ['/winter.png']
   const [index, setIndex] = useState(0)
 
@@ -20,12 +49,15 @@ export default function ProductMediaCarousel({ images = [], title }) {
         type="button"
         onClick={() => goTo(-1)}
         aria-label="Show previous image"
-        className="px-4 py-2 text-xs uppercase tracking-[0.4em] text-black"
+        className="flex h-10 w-10 items-center justify-center text-black"
       >
-        Prev
+        <ArrowIcon direction="left" />
       </button>
 
-      <div className="relative aspect-[3/4] w-full max-w-3xl">
+      <div
+        className="relative aspect-[3/4] w-full max-w-3xl"
+        style={{ maxHeight }}
+      >
         <Image
           src={frames[index]}
           alt={`${title} frame ${index + 1}`}
@@ -40,9 +72,9 @@ export default function ProductMediaCarousel({ images = [], title }) {
         type="button"
         onClick={() => goTo(1)}
         aria-label="Show next image"
-        className="px-4 py-2 text-xs uppercase tracking-[0.4em] text-black"
+        className="flex h-10 w-10 items-center justify-center text-black"
       >
-        Next
+        <ArrowIcon direction="right" />
       </button>
     </div>
   )

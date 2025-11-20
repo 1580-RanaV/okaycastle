@@ -1,9 +1,9 @@
 const catalog = [
   {
     slug: 'castlebuilt',
-    title: 'CASTLEBUILT',
-    description: 'Studio crest heavyweight tee in washed black.',
-    price: 18990,
+    title: 'castle built tshirt',
+    description: 'castle built heavyweight black tee featuring the castle horse.',
+    price: 26990,
     images: {
       front: '/products/castlebuilt-front.png',
       back: '/products/castlebuilt-back.png',
@@ -18,29 +18,12 @@ const catalog = [
   },
   {
     slug: 'signature-black',
-    title: 'SIGNATURE BLACK',
-    description: 'Signature monogram long sleeve in jet black.',
+    title: 'okaycastle signature tshirt',
+    description: 'heavyweight black tee with pocket print with the same on the back, a larger one.',
     price: 22490,
     images: {
       front: '/products/signature-black-front.png',
       back: '/products/signature-black-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: 'signature-red',
-    title: 'SIGNATURE RED',
-    description: 'Limited crimson run with tonal puff print.',
-    price: 22490,
-    images: {
-      front: '/products/signature-red-front.png',
-      back: '/products/signature-red-back.png',
     },
     sizes: {
       xs: false,
@@ -68,13 +51,47 @@ const catalog = [
     },
   },
   {
-    slug: 'okcstl-sports',
-    title: 'OKCSTL SPORTS',
-    description: 'Varsity inspired club jersey for the court.',
-    price: 19990,
+    slug: 'horse-logo-black-sweatshirt',
+    title: 'core horse black sweatshirt',
+    description: 'Everyday heavyweight full sleeve sweatshirt in black.',
+    price: 15990,
     images: {
-      front: '/products/okcstlsports-front.png',
-      back: '/products/okcstlsports-back.png',
+      front: '/products/core-sweatshirt-front.png',
+      back: '/products/core-sweatshirt-back.png',
+    },
+    sizes: {
+      xs: true,
+      s: false,
+      m: true,
+      l: false,
+      xl: false,
+    },
+  },
+  {
+    slug: 'horse-logo-grey-hoodie',
+    title: 'core horse black sweatshirt',
+    description: 'dailywear single jersey melange grey pure cotton hoodie.',
+    price: 45990,
+    images: {
+      front: '/products/core-greyhoodie-front.png',
+      back: '/products/core-greyhoodie-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+  {
+    slug: 'red-hoodie',
+    title: 'core horse red hoodie',
+    description: 'winterwear heavyweight red hoodie with hood and drawstrings.',
+    price: 65990,
+    images: {
+      front: '/products/red-hoodie-front.png',
+      back: '/products/red-hoodie-back.png',
     },
     sizes: {
       xs: false,
