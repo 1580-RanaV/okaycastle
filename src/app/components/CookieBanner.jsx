@@ -47,7 +47,7 @@ const CookieBanner = () => {
           isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
         }`}
       >
-        <div className="flex items-start justify-between border-b border-black/10 px-5 py-4">
+        <div className="flex items-start justify-between px-5 py-4">
           <span className="text-sm font-semibold text-black">Okaycastle</span>
           <button
             type="button"
@@ -55,7 +55,7 @@ const CookieBanner = () => {
             aria-label="Close cookie banner"
             className="text-lg text-black"
           >
-            ×
+            CLOSE
           </button>
         </div>
         <div className="space-y-4 px-5 py-6 text-[13px] leading-relaxed text-black">

@@ -116,10 +116,10 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
           ))}
         </div>
 
-        <div className="pointer-events-none absolute left-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-black bg-white/80 text-black shadow-sm">
+        <div className="pointer-events-none absolute left-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center border border-black bg-white/80 text-black shadow-sm">
           <ArrowIcon direction="left" />
         </div>
-        <div className="pointer-events-none absolute right-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-black bg-white/80 text-black shadow-sm">
+        <div className="pointer-events-none absolute right-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center border border-black bg-white/80 text-black shadow-sm">
           <ArrowIcon direction="right" />
         </div>
       </div>
