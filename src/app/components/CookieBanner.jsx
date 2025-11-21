@@ -41,44 +41,44 @@ const CookieBanner = () => {
   }
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 flex justify-center px-4 pb-6 sm:px-8">
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 flex justify-center px-0">
       <div
-        className={`pointer-events-auto w-full max-w-4xl border border-black/10 bg-white p-6 sm:p-10 shadow-[0_30px_80px_rgba(0,0,0,0.15)] transition duration-500 ${
-          isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'
+        className={`pointer-events-auto w-full bg-white transition duration-500 ${
+          isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
         }`}
       >
-        <div className="flex flex-col gap-6 text-sm text-black sm:text-base">
-          <div className="space-y-2 text-center sm:space-y-3">
-            <p className="text-black uppercase">Cookie Notice</p>
-            <h3 className="text-2xl font-notch">Okaycastle keeps things minimal.</h3>
-            <p className="text-black">
-              We only store what is needed to remember this choice and keep the castle running smoothly.
-              Pick the path that feels right, the experience stays the same either way.
-            </p>
-          </div>
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-center">
+        <div className="flex items-start justify-between border-b border-black/10 px-5 py-4">
+          <span className="text-sm font-semibold text-black">Okaycastle</span>
+          <button
+            type="button"
+            onClick={() => handleChoice('rejected')}
+            aria-label="Close cookie banner"
+            className="text-lg text-black"
+          >
+            ×
+          </button>
+        </div>
+        <div className="space-y-4 px-5 py-6 text-[13px] leading-relaxed text-black">
+          <p>
+            We use a few cookies to remember your preferences and keep the studio site running smoothly. Accept to
+            continue or decline to keep it minimal.
+          </p>
+          <div className="flex flex-col gap-3">
             <button
               type="button"
               onClick={() => handleChoice('accepted')}
-              className="h-12 min-w-[160px] border border-black bg-black text-white"
+              className="h-12 w-full border border-black bg-black text-sm font-medium text-white"
             >
-              Accept all
+              Accept
             </button>
             <button
               type="button"
               onClick={() => handleChoice('rejected')}
-              className="h-12 min-w-[160px] border border-black bg-white text-black"
+              className="h-12 w-full border border-black bg-white text-sm font-medium text-black"
             >
-              Reject all
+              Decline
             </button>
           </div>
-          <p className="text-center text-xs text-black/50">
-            Review our{' '}
-            <a href="/terms" className="text-black">
-              terms
-            </a>{' '}
-            for more details.
-          </p>
         </div>
       </div>
     </div>

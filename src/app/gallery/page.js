@@ -23,6 +23,17 @@ export default function Gallery() {
         {/* hero image */}
         <div className="w-full">
           <Image
+            src="/gallery-2.png"
+            alt="Okaycastle studio lookbook"
+            width={1400}
+            height={1900}
+            priority
+            className="h-auto w-full object-cover"
+          />
+        </div>
+
+        <div className="w-full">
+          <Image
             src="/gallery-1.png"
             alt="Okaycastle studio lookbook"
             width={1400}
@@ -34,7 +45,18 @@ export default function Gallery() {
 
         <div className="w-full">
           <Image
-            src="/gallery-2.png"
+            src="/gallery-3.png"
+            alt="Okaycastle studio lookbook"
+            width={1400}
+            height={1900}
+            priority
+            className="h-auto w-full object-cover"
+          />
+        </div>
+
+        <div className="w-full">
+          <Image
+            src="/gallery-4.png"
             alt="Okaycastle studio lookbook"
             width={1400}
             height={1900}

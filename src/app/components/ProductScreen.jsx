@@ -48,21 +48,11 @@ export default function ProductScreen({ products, initialSlug }) {
 
   return (
     <div className="flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-white text-black px-6 py-10 sm:px-10">
-      <div className="flex w-full max-w-[900px] flex-col items-center gap-5 text-center">
-        {nextSlug && (
-          <div className="flex w-full justify-end">
-            <a
-              href={`/market/${nextSlug}`}
-              className="text-[11px] uppercase tracking-[0.35em] text-black underline-offset-4"
-            >
-              Next Item
-            </a>
-          </div>
-        )}
+      <div className="flex w-full max-w-[900px] flex-col items-center gap-6 text-center">
         <ProductMediaCarousel
           images={frames}
           title={product.title}
-          maxHeight="60vh"
+          maxHeight="55vh"
         />
 
         <div className="space-y-1">
@@ -99,7 +89,7 @@ export default function ProductScreen({ products, initialSlug }) {
           })}
         </div>
 
-        <div className="pt-1">
+        <div className="flex flex-col items-center gap-3 pt-2">
           <button
             type="button"
             disabled
@@ -107,6 +97,14 @@ export default function ProductScreen({ products, initialSlug }) {
           >
             Buy
           </button>
+          {nextSlug && (
+            <a
+              href={`/market/${nextSlug}`}
+              className="text-[11px] uppercase tracking-[0.35em] text-black"
+            >
+              Next Item
+            </a>
+          )}
         </div>
       </div>
     </div>
