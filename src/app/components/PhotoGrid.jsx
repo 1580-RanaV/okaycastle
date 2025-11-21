@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react'
 
 import LoadingWatcher from '@/app/components/LoadingWatcher'
 
-const galleryImages = ['/gallery-1.png', '/gallery-2.png', '/gallery-3.png', '/gallery-4.png']
+const galleryImages = ['/gallery-1.png', '/gallery-2.png', '/gallery-4.png']
 const STORAGE_KEY = 'oc-gallery-index'
 
 export default function PhotoGrid() {
@@ -37,7 +37,14 @@ export default function PhotoGrid() {
             className="object-contain"
           />
         </a>
+        <p className="text-xs uppercase text-black">
+          homegrown independent ready to wear apparel design house only @okcstl
+        </p>
+        <p>
+            okaycastle © 2025 & 2026
+        </p>
       </div>
     </section>
+
   )
 }
