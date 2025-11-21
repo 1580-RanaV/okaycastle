@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import Image from 'next/image'
 
 const ArrowIcon = ({ direction = 'left' }) => (
@@ -35,47 +35,94 @@ const ArrowIcon = ({ direction = 'left' }) => (
 export default function ProductMediaCarousel({ images = [], title, maxHeight = '70vh' }) {
   const frames = images.length ? images : ['/winter.png']
   const [index, setIndex] = useState(0)
+  const [dragOffset, setDragOffset] = useState(0)
+  const isDragging = useRef(false)
+  const startXRef = useRef(null)
 
   const goTo = (direction) => {
     setIndex((prev) => {
       const next = (prev + direction + frames.length) % frames.length
       return next
     })
+    setDragOffset(0)
+    isDragging.current = false
+  }
+
+  const handleTouchStart = (event) => {
+    startXRef.current = event.touches[0]?.clientX ?? 0
+    isDragging.current = true
+    setDragOffset(0)
+  }
+
+  const handleTouchMove = (event) => {
+    if (!isDragging.current) return
+    const currentX = event.touches[0]?.clientX ?? 0
+    setDragOffset(currentX - (startXRef.current || 0))
+  }
+
+  const handleTouchEnd = (event) => {
+    if (!isDragging.current) return
+    const endX = event.changedTouches[0]?.clientX ?? (startXRef.current || 0)
+    const delta = endX - (startXRef.current || 0)
+    if (Math.abs(delta) > 40) {
+      goTo(delta < 0 ? 1 : -1)
+    } else {
+      setDragOffset(0)
+    }
+    isDragging.current = false
   }
 
   return (
     <div className="flex w-full items-center justify-center gap-4 sm:gap-6">
-      <button
-        type="button"
-        onClick={() => goTo(-1)}
-        aria-label="Show previous image"
-        className="flex h-10 w-10 items-center justify-center text-black"
-      >
-        <ArrowIcon direction="left" />
-      </button>
-
       <div
-        className="relative aspect-[3/4] w-full max-w-3xl"
+        className="relative aspect-[3/4] w-full max-w-3xl overflow-hidden"
         style={{ maxHeight }}
+        onTouchStart={handleTouchStart}
+        onTouchMove={handleTouchMove}
+        onTouchEnd={handleTouchEnd}
       >
-        <Image
-          src={frames[index]}
-          alt={`${title} frame ${index + 1}`}
-          fill
-          sizes="(max-width: 768px) 90vw, 60vw"
-          className="object-contain"
-          priority={index === 0}
+        <div
+          className="absolute inset-y-0 left-0 z-10 w-1/4 cursor-pointer"
+          onClick={() => goTo(-1)}
+          aria-hidden="true"
         />
-      </div>
+        <div
+          className="absolute inset-y-0 right-0 z-10 w-1/4 cursor-pointer"
+          onClick={() => goTo(1)}
+          aria-hidden="true"
+        />
 
-      <button
-        type="button"
-        onClick={() => goTo(1)}
-        aria-label="Show next image"
-        className="flex h-10 w-10 items-center justify-center text-black"
-      >
-        <ArrowIcon direction="right" />
-      </button>
+        <div
+          className="flex h-full w-full"
+          style={{
+            transform: `translateX(calc(-${index * 100}% + ${dragOffset}px))`,
+            transition: isDragging.current ? 'none' : 'transform 0.35s ease',
+          }}
+        >
+          {frames.map((frame, idx) => (
+            <div
+              key={`${frame}-${idx}`}
+              className="relative h-full w-full shrink-0 bg-white"
+            >
+              <Image
+                src={frame}
+                alt={`${title} frame ${idx + 1}`}
+                fill
+                sizes="(max-width: 768px) 90vw, 60vw"
+                className="object-contain"
+                priority={idx === 0}
+              />
+            </div>
+          ))}
+        </div>
+
+        <div className="pointer-events-none absolute left-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-black bg-white/80 text-black shadow-sm">
+          <ArrowIcon direction="left" />
+        </div>
+        <div className="pointer-events-none absolute right-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-black bg-white/80 text-black shadow-sm">
+          <ArrowIcon direction="right" />
+        </div>
+      </div>
     </div>
   )
 }

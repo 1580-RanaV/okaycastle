@@ -1,80 +1,31 @@
 const catalog = [
   {
-    slug: 'castlebuilt',
-    title: 'castle built tshirt',
-    description: 'castle built heavyweight black tee featuring the castle horse.',
-    price: 26990,
-    images: {
-      front: '/products/castlebuilt-front.png',
-      back: '/products/castlebuilt-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: 'signature-black',
-    title: 'okaycastle signature tshirt',
-    description: 'heavyweight black tee with pocket print with the same on the back, a larger one.',
-    price: 22490,
-    images: {
-      front: '/products/signature-black-front.png',
-      back: '/products/signature-black-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: 'ivory-basic',
-    title: 'IVORY BASIC',
-    description: 'Everyday ivory tee with micro OK castle lockup.',
-    price: 15990,
-    images: {
-      front: '/products/ivory-basic-front.png',
-      back: '/products/icory-basic-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: 'horse-logo-black-sweatshirt',
-    title: 'core horse black sweatshirt',
-    description: 'Everyday heavyweight full sleeve sweatshirt in black.',
-    price: 15990,
+    slug: 'okcstl-core-black-sweatshirt',
+    title: 'core logo black sweatshirt',
+    description:
+      'heavyweight, boxy loose drop shoulder fit, cotton-poly blend',
+    price: 12490,
     images: {
       front: '/products/core-sweatshirt-front.png',
       back: '/products/core-sweatshirt-back.png',
     },
     sizes: {
-      xs: true,
+      xs: false,
       s: false,
-      m: true,
+      m: false,
       l: false,
       xl: false,
     },
   },
   {
-    slug: 'horse-logo-grey-hoodie',
-    title: 'core horse black sweatshirt',
-    description: 'dailywear single jersey melange grey pure cotton hoodie.',
-    price: 45990,
+    slug: 'okcstl-core-logo-red-hoodie',
+    title: 'core logo red hoodie',
+    description:
+      'heavyweight, regular fit, cotton-poly blend',
+    price: 16490,
     images: {
-      front: '/products/core-greyhoodie-front.png',
-      back: '/products/core-greyhoodie-back.png',
+      front: '/products/red-hoodie-front.png',
+      back: '/products/red-hoodie-back.png',
     },
     sizes: {
       xs: false,
@@ -85,13 +36,14 @@ const catalog = [
     },
   },
   {
-    slug: 'red-hoodie',
-    title: 'core horse red hoodie',
-    description: 'winterwear heavyweight red hoodie with hood and drawstrings.',
-    price: 65990,
+    slug: 'destrier-flamed-tshirt',
+    title: 'destrier flamed tshirt',
+    description:
+      'heavyweight, boxy loose drop shoulder fit, cotton-poly blend',
+    price: 6990,
     images: {
-      front: '/products/red-hoodie-front.png',
-      back: '/products/red-hoodie-back.png',
+      front: '/products/burning-horse-front.png',
+      back: '/products/burning-hose-back.png',
     },
     sizes: {
       xs: false,

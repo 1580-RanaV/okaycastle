@@ -17,6 +17,11 @@ export default function ProductScreen({ products, initialSlug }) {
     const match = products.find((item) => item.slug === initialSlug)
     return match || products[0]
   }, [products, initialSlug])
+  const currentIndex = useMemo(
+    () => products.findIndex((item) => item.slug === product.slug),
+    [products, product.slug]
+  )
+  const nextSlug = products[(currentIndex + 1) % products.length]?.slug
 
   const frames = useMemo(() => {
     const imgs = [product.images?.front, product.images?.back].filter(Boolean)
@@ -43,17 +48,27 @@ export default function ProductScreen({ products, initialSlug }) {
 
   return (
     <div className="flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-white text-black px-6 py-10 sm:px-10">
-      <div className="flex w-full max-w-[1040px] flex-col items-center gap-6 text-center">
+      <div className="flex w-full max-w-[900px] flex-col items-center gap-5 text-center">
+        {nextSlug && (
+          <div className="flex w-full justify-end">
+            <a
+              href={`/market/${nextSlug}`}
+              className="text-[11px] uppercase tracking-[0.35em] text-black underline-offset-4"
+            >
+              Next Item
+            </a>
+          </div>
+        )}
         <ProductMediaCarousel
           images={frames}
           title={product.title}
           maxHeight="60vh"
         />
 
-        <div className="space-y-2">
-          <h1 className="text-2xl font-light tracking-tight sm:text-3xl">{product.title}</h1>
-          <p className="text-xs text-black/60 sm:text-sm">{product.description}</p>
-          <p className="text-sm font-medium tracking-[0.2em]">{priceLabel}</p>
+        <div className="space-y-1">
+          <h1 className="text-xl font-light tracking-tight sm:text-2xl">{product.title}</h1>
+          <p className="text-[11px] text-black/70 sm:text-xs">{product.description}</p>
+          <p className="text-sm font-medium tracking-[0.15em]">{priceLabel}</p>
         </div>
 
         <div className="flex flex-wrap justify-center gap-3">
@@ -65,9 +80,9 @@ export default function ProductScreen({ products, initialSlug }) {
                 type="button"
                 key={size.key}
                 className={[
-                  'relative flex min-w-[58px] items-center justify-center px-4 py-2 text-xs font-medium uppercase tracking-[0.2em]',
-                  available ? 'bg-black/5 text-black cursor-pointer' : 'bg-transparent text-black/35 cursor-not-allowed',
-                  isSelected ? 'border border-black' : 'border border-transparent',
+                  'relative flex min-w-[56px] items-center justify-center px-4 py-3 text-[11px] font-medium uppercase tracking-[0.2em]',
+                  available ? 'cursor-pointer border border-black/20 bg-white text-black' : 'cursor-not-allowed border border-transparent bg-transparent text-black/35',
+                  isSelected && available ? 'bg-black text-white border-black' : '',
                 ].join(' ')}
                 onClick={() => available && setSelectedSize(size.key)}
                 disabled={!available}
@@ -84,25 +99,15 @@ export default function ProductScreen({ products, initialSlug }) {
           })}
         </div>
 
-        <button
-          type="button"
-          disabled={soldOut}
-          className={[
-            'group relative inline-flex items-center justify-center px-8 py-3 text-xs font-medium uppercase tracking-[0.3em]',
-            'border border-black',
-            soldOut ? 'cursor-not-allowed border-black/25 text-black/30' : 'text-black',
-          ].join(' ')}
-        >
-          <span className={`transition ${soldOut ? 'opacity-0' : 'group-hover:opacity-0'}`}>Buy Now</span>
-          <span
-            aria-hidden="true"
-            className={`absolute text-lg transition ${
-              soldOut ? 'opacity-100 text-black/30' : 'opacity-0 text-black group-hover:opacity-100'
-            }`}
+        <div className="pt-1">
+          <button
+            type="button"
+            disabled
+            className="inline-flex min-w-[140px] items-center justify-center border border-black bg-black px-8 py-3 text-xs font-medium uppercase tracking-[0.2em] text-white opacity-40"
           >
-            X
-          </span>
-        </button>
+            Buy
+          </button>
+        </div>
       </div>
     </div>
   )
