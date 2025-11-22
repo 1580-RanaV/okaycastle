@@ -3,7 +3,7 @@ const catalog = [
     slug: 'okcstl-core-black-sweatshirt',
     title: 'Core Logo Black Sweatshirt',
     description:
-      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blend',
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 12490,
     images: {
       front: '/products/core-sweatshirt-front.png',
@@ -21,7 +21,7 @@ const catalog = [
     slug: 'okcstl-core-logo-red-hoodie',
     title: 'Core Logo Red Hoodie',
     description:
-      'Heavyweight, regular fit, cotton-poly blend',
+      'Heavyweight, regular fit, cotton-poly blended fabric',
     price: 16490,
     images: {
       front: '/products/red-hoodie-front.png',
@@ -39,11 +39,47 @@ const catalog = [
     slug: 'destrier-flamed-tshirt',
     title: 'Destrier Flamed Tshirt',
     description:
-      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blend',
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 6990,
     images: {
       front: '/products/burning-horse-front.png',
       back: '/products/burning-hose-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+  {
+    slug: 'be-free-tshirt',
+    title: 'be free Tshirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 6990,
+    images: {
+      front: '/products/be-free-front.png',
+      back: '/products/be-free-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+   {
+    slug: 'basic-beige-tshirt',
+    title: 'basic beige Tshirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 6990,
+    images: {
+      front: '/products/logo-beige-front.png',
+      back: '/products/logo-beige-back.png',
     },
     sizes: {
       xs: false,

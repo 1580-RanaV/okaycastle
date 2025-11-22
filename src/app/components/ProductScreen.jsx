@@ -102,7 +102,7 @@ export default function ProductScreen({ products, initialSlug }) {
               href={`/market/${nextSlug}`}
               className="text-[11px] text-black"
             >
-              Next Item 
+              ( Next Item )
             </a>
           )}
         </div>

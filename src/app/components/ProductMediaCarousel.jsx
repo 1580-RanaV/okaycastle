@@ -82,12 +82,12 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
         onTouchEnd={handleTouchEnd}
       >
         <div
-          className="absolute inset-y-0 left-0 z-10 w-1/4 cursor-pointer"
+          className="absolute inset-y-0 left-0 z-10 hidden w-1/4 cursor-pointer sm:block"
           onClick={() => goTo(-1)}
           aria-hidden="true"
         />
         <div
-          className="absolute inset-y-0 right-0 z-10 w-1/4 cursor-pointer"
+          className="absolute inset-y-0 right-0 z-10 hidden w-1/4 cursor-pointer sm:block"
           onClick={() => goTo(1)}
           aria-hidden="true"
         />
@@ -116,11 +116,22 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
           ))}
         </div>
 
-        <div className="pointer-events-none absolute left-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center border border-black bg-white/80 text-black shadow-sm">
+        <div className="pointer-events-none absolute left-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center text-black sm:flex">
           <ArrowIcon direction="left" />
         </div>
-        <div className="pointer-events-none absolute right-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center border border-black bg-white/80 text-black shadow-sm">
+        <div className="pointer-events-none absolute right-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center sm:flex">
           <ArrowIcon direction="right" />
+        </div>
+        <div className="absolute bottom-3 left-1/2 z-20 flex -translate-x-1/2 gap-2 sm:hidden">
+          {frames.map((_, dotIdx) => (
+            <button
+              key={`indicator-${dotIdx}`}
+              type="button"
+              className={`h-3 w-3 rounded-full border border-black/70 ${dotIdx === index ? 'bg-black' : 'bg-white/70'}`}
+              onClick={() => setIndex(dotIdx)}
+              aria-label={`Show image ${dotIdx + 1}`}
+            />
+          ))}
         </div>
       </div>
     </div>
