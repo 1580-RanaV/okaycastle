@@ -47,7 +47,7 @@ export default function ProductScreen({ products, initialSlug }) {
       : ''
 
   return (
-    <div className="flex h-screen w-full flex-col items-center justify-start overflow-hidden bg-white text-black px-6 pt-20 sm:px-10 sm:pt-24">
+    <div className="flex min-h-screen w-full flex-col items-center justify-start bg-white px-6 pb-12 pt-20 text-black sm:px-10 sm:pt-24">
       <div className="flex w-full max-w-[900px] flex-col items-center gap-6 text-center">
         <ProductMediaCarousel
           images={frames}
