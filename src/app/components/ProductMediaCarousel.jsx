@@ -73,7 +73,7 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
   }
 
   return (
-    <div className="flex w-full items-center justify-center gap-4 sm:gap-6">
+    <div className="flex w-full flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
       <div
         className="relative aspect-[3/4] w-full max-w-3xl overflow-hidden"
         style={{ maxHeight }}
@@ -122,17 +122,17 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
         <div className="pointer-events-none absolute right-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center sm:flex">
           <ArrowIcon direction="right" />
         </div>
-        <div className="absolute bottom-3 left-1/2 z-20 flex -translate-x-1/2 gap-2 sm:hidden">
-          {frames.map((_, dotIdx) => (
-            <button
-              key={`indicator-${dotIdx}`}
-              type="button"
-              className={`h-3 w-3 rounded-full border border-black/70 ${dotIdx === index ? 'bg-black' : 'bg-white/70'}`}
-              onClick={() => setIndex(dotIdx)}
-              aria-label={`Show image ${dotIdx + 1}`}
-            />
-          ))}
-        </div>
+      </div>
+      <div className="mt-5 flex justify-center gap-2 sm:hidden">
+        {frames.map((_, dotIdx) => (
+          <button
+            key={`indicator-${dotIdx}`}
+            type="button"
+            className={`h-2 w-2 rounded-full border border-black/70 ${dotIdx === index ? 'bg-black' : 'bg-white/70'}`}
+            onClick={() => setIndex(dotIdx)}
+            aria-label={`Show image ${dotIdx + 1}`}
+          />
+        ))}
       </div>
     </div>
   )

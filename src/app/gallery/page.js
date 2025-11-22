@@ -53,6 +53,18 @@ export default function Gallery() {
             className="h-auto w-full object-cover"
           />
         </div>
+
+        <div className="w-full">
+          <Image
+            src="/gallery-5.png"
+            alt="Okaycastle studio lookbook"
+            width={1400}
+            height={1900}
+            priority
+            className="h-auto w-full object-cover"
+          />
+        </div>
+
       </div>
     </section>
     </>

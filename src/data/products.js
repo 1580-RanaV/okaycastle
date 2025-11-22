@@ -72,14 +72,32 @@ const catalog = [
     },
   },
    {
-    slug: 'basic-beige-tshirt',
-    title: 'basic beige Tshirt',
+    slug: 'support-the-creatives-tshirt',
+    title: 'support the creatives Tshirt',
     description:
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 6990,
     images: {
-      front: '/products/logo-beige-front.png',
-      back: '/products/logo-beige-back.png',
+      front: '/products/support-front.png',
+      back: '/products/support-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+  {
+    slug: '2029-tshirt',
+    title: '2029 Tshirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 6990,
+    images: {
+      front: '/products/2029-front.png',
+      back: '/products/be-free-back.png',
     },
     sizes: {
       xs: false,
