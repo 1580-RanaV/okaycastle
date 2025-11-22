@@ -24,10 +24,10 @@ export default function PhotoGrid() {
             className="object-contain"
           />
         </a>
-        <p className="text-xs uppercase text-black text-center">
-          homegrown independent ready to wear apparel design house, for the love of consistency © okaycastle
+        <p className="text-xs text-black text-center">
+          Homegrown independent ready-to-wear apparel design house, for the love of consistency. © okaycastle
         </p>
-        <p className="text-xs uppercase text-black text-center">
+        <p className="text-xs text-black uppercase text-center">
          only at @okcstl
         </p>
       </div>

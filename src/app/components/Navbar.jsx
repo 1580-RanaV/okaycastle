@@ -33,7 +33,7 @@ const ArrowIcon = ({ open }) => (
   </svg>
 )
 
-const linkClasses = () => 'pointer-events-auto text-xs uppercase tracking-[0.4em] text-black'
+const linkClasses = () => 'pointer-events-auto text-xs  tracking-[0.4em] text-black'
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -72,7 +72,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setMenuOpen((prev) => !prev)}
-          className="flex items-center gap-2 text-xs uppercase tracking-[0.4em] text-black"
+          className="flex items-center gap-2 text-xs  tracking-[0.4em] text-black"
         >
           Menu
           <ArrowIcon open={menuOpen} />
@@ -90,7 +90,7 @@ export default function Navbar() {
             <Link
               key={item.href}
               href={item.href}
-              className="px-2 py-1 text-xs uppercase tracking-[0.3em] text-black"
+              className="px-2 py-1 text-xs  tracking-[0.3em] text-black"
               onClick={() => setMenuOpen(false)}
             >
               {item.label}

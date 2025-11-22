@@ -1,9 +1,9 @@
 const catalog = [
   {
     slug: 'okcstl-core-black-sweatshirt',
-    title: 'core logo black sweatshirt',
+    title: 'Core Logo Black Sweatshirt',
     description:
-      'heavyweight, boxy loose drop shoulder fit, cotton-poly blend',
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blend',
     price: 12490,
     images: {
       front: '/products/core-sweatshirt-front.png',
@@ -19,9 +19,9 @@ const catalog = [
   },
   {
     slug: 'okcstl-core-logo-red-hoodie',
-    title: 'core logo red hoodie',
+    title: 'Core Logo Red Hoodie',
     description:
-      'heavyweight, regular fit, cotton-poly blend',
+      'Heavyweight, regular fit, cotton-poly blend',
     price: 16490,
     images: {
       front: '/products/red-hoodie-front.png',
@@ -37,9 +37,9 @@ const catalog = [
   },
   {
     slug: 'destrier-flamed-tshirt',
-    title: 'destrier flamed tshirt',
+    title: 'Destrier Flamed Tshirt',
     description:
-      'heavyweight, boxy loose drop shoulder fit, cotton-poly blend',
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blend',
     price: 6990,
     images: {
       front: '/products/burning-horse-front.png',

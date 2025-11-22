@@ -46,7 +46,7 @@ export default function MarketPage() {
               </div>
 
               <div className="text-center">
-                <p className="text-sm font-medium uppercase tracking-[0.4em]">{product.title}</p>
+                <p className="text-sm">{product.title}</p>
               </div>
             </Link>
           ))}

@@ -93,16 +93,16 @@ export default function ProductScreen({ products, initialSlug }) {
           <button
             type="button"
             disabled
-            className="inline-flex min-w-[140px] items-center justify-center border border-black bg-black px-8 py-3 text-xs font-medium uppercase tracking-[0.2em] text-white opacity-40"
+            className="inline-flex min-w-[140px] items-center justify-center border border-black bg-black px-8 py-3 text-xs text-white opacity-40"
           >
             Buy
           </button>
           {nextSlug && (
             <a
               href={`/market/${nextSlug}`}
-              className="text-[11px] uppercase tracking-[0.35em] text-black"
+              className="text-[11px] text-black"
             >
-              Next Item
+              Next Item 
             </a>
           )}
         </div>
