@@ -33,7 +33,7 @@ const ArrowIcon = ({ direction = 'left' }) => (
 )
 
 export default function ProductMediaCarousel({ images = [], title, maxHeight = '70vh' }) {
-  const frames = images.length ? images : ['/winter.png']
+  const frames = images.length ? images : ['/logo.png']
   const [index, setIndex] = useState(0)
   const [dragOffset, setDragOffset] = useState(0)
   const isDragging = useRef(false)

@@ -4,6 +4,8 @@ import Navbar from '@/app/components/Navbar'
 import ProductScreen from '@/app/components/ProductScreen'
 import { getProductBySlug, getProductSlugs, orderProducts } from '@/data/products'
 
+const orderedProducts = orderProducts()
+
 export function generateStaticParams() {
   return getProductSlugs().map((slug) => ({ slug }))
 }
@@ -30,8 +32,6 @@ export default async function ProductPage({ params }) {
   if (!product) {
     notFound()
   }
-
-  const orderedProducts = orderProducts()
 
   return (
     <div className="bg-white text-black">

@@ -5,6 +5,13 @@ import Navbar from '@/app/components/Navbar'
 
 import LoadingWatcher from '@/app/components/LoadingWatcher'
 
+const galleryImages = [
+  '/gallery-2.png',
+  '/gallery-1.png',
+  '/gallery-4.png',
+  '/gallery-5.png',
+]
+
 export default function Gallery() {
   return (
     <>
@@ -19,51 +26,20 @@ export default function Gallery() {
       `}</style>
 
       <div className="mx-auto flex min-h-screen max-w-[1200px] flex-col gap-20 px-6 pb-24 sm:px-10 md:px-16 lg:px-20">
-        <LoadingWatcher sources={['/winter.png']} />
+        <LoadingWatcher sources={galleryImages} />
         {/* hero image */}
-        <div className="w-full">
-          <Image
-            src="/gallery-2.png"
-            alt="Okaycastle studio lookbook"
-            width={1400}
-            height={1900}
-            priority
-            className="h-auto w-full object-cover"
-          />
-        </div>
-
-        <div className="w-full">
-          <Image
-            src="/gallery-1.png"
-            alt="Okaycastle studio lookbook"
-            width={1400}
-            height={1900}
-            priority
-            className="h-auto w-full object-cover"
-          />
-        </div>
-
-        <div className="w-full">
-          <Image
-            src="/gallery-4.png"
-            alt="Okaycastle studio lookbook"
-            width={1400}
-            height={1900}
-            priority
-            className="h-auto w-full object-cover"
-          />
-        </div>
-
-        <div className="w-full">
-          <Image
-            src="/gallery-5.png"
-            alt="Okaycastle studio lookbook"
-            width={1400}
-            height={1900}
-            priority
-            className="h-auto w-full object-cover"
-          />
-        </div>
+        {galleryImages.map((src, index) => (
+          <div className="w-full" key={src}>
+            <Image
+              src={src}
+              alt="Okaycastle studio lookbook"
+              width={1400}
+              height={1900}
+              priority={index === 0}
+              className="h-auto w-full object-cover"
+            />
+          </div>
+        ))}
 
       </div>
     </section>

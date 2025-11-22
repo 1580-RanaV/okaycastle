@@ -25,7 +25,7 @@ export default function ProductScreen({ products, initialSlug }) {
 
   const frames = useMemo(() => {
     const imgs = [product.images?.front, product.images?.back].filter(Boolean)
-    return imgs.length ? imgs : ['/winter.png']
+    return imgs.length ? imgs : ['/logo.png']
   }, [product])
 
   const soldOut = SIZE_ORDER.every(({ key }) => !product.sizes?.[key])
