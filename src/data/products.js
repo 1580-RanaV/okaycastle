@@ -89,14 +89,14 @@ const catalog = [
       xl: false,
     },
   },
-  {
-    slug: '2029-tshirt',
-    title: '2029 Tshirt',
+   {
+    slug: 'okcstl-trustee-funds-tshirt',
+    title: 'OKCSTL TRUSTEE FUNDS TSHIRT',
     description:
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 6990,
     images: {
-      front: '/products/2029-front.png',
+      front: '/products/funds-front.png',
       back: '/products/be-free-back.png',
     },
     sizes: {
