@@ -24,7 +24,7 @@ const catalog = [
       'Heavyweight, regular fit, cotton-poly blended fabric',
     price: 16490,
     images: {
-      front: '/products/red-hoodie-front.png',
+      front: '/products/red-front.png',
       back: '/products/red-hoodie-back.png',
     },
     sizes: {
@@ -89,15 +89,33 @@ const catalog = [
       xl: false,
     },
   },
-   {
-    slug: 'okcstl-trustee-funds-tshirt',
-    title: 'OKCSTL TRUSTEE FUNDS TSHIRT',
+  {
+    slug: '990-hoodie',
+    title: '990 hoodie',
+    description:
+      'Heavyweight hoodie, regular slightly boxy fit, cotton-poly blended fabric',
+    price: 6990,
+    images: {
+      front: '/products/990hoodie-front.png',
+      back: '/products/990hoodie-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+  {
+    slug: 'okcstl-tshirt',
+    title: 'the okcstl Tshirt',
     description:
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 6990,
     images: {
-      front: '/products/funds-front.png',
-      back: '/products/be-free-back.png',
+      front: '/products/okcstl-front.png',
+      back: '/products/okcstl-back.png',
     },
     sizes: {
       xs: false,
