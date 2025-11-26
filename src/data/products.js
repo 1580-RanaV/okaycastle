@@ -125,6 +125,24 @@ const catalog = [
       xl: false,
     },
   },
+  {
+    slug: 'castle-bros-tshirt',
+    title: 'castle brothers Tshirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 6990,
+    images: {
+      front: '/products/bros-front.png',
+      back: '/products/bros-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
 ]
 
 const defaultOrder = catalog.map((product) => product.slug)
