@@ -143,6 +143,24 @@ const catalog = [
       xl: false,
     },
   },
+  {
+    slug: 'castle-court-tshirt',
+    title: 'castle court Tshirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 6990,
+    images: {
+      front: '/products/court-front.png',
+      back: '/products/be-free-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
 ]
 
 const defaultOrder = catalog.map((product) => product.slug)

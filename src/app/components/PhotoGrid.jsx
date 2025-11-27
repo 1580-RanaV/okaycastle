@@ -25,10 +25,10 @@ export default function PhotoGrid() {
           />
         </a>
         <p className="text-xs text-black text-center">
-          Homegrown independent ready-to-wear apparel design house, for the love of consistency. © okaycastle
+          Homegrown independent ready-to-wear apparel design house, for the love of consistency © okaycastle
         </p>
         <p className="text-xs text-black uppercase text-center">
-         only at @okcstl
+         find us @okcstl
         </p>
       </div>
     </section>
