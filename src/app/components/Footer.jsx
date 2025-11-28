@@ -105,7 +105,7 @@ export default function Footer() {
               {buttonLabel}
             </button>
             <p className="text-[10px] tracking-[0.08em] text-black/70">
-              By sharing your email, you agree to our terms.
+              By sharing your email, you agree to our <span className='underline underline-offset-2'><a href='/terms'>terms</a></span>
             </p>
           </div>
 

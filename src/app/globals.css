@@ -41,13 +41,14 @@ body {
   margin: 0;
   padding: 0;
   text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 /* Apply globally to every element */
 * {
   font-size: 0.8rem !important;
   box-sizing: border-box;
-  letter-spacing: 0;
+  letter-spacing: 0.5px;
   text-transform: uppercase;
 }
 

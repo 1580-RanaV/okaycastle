@@ -8,12 +8,12 @@ const chosenSrc = '/gallery-5.png'
 
 export default function PhotoGrid() {
   return (
-    <section className="flex min-h-screen w-full items-center justify-center bg-white text-black px-6 sm:px-10">
+    <section className="flex w-full items-center justify-center bg-white text-black px-6 sm:px-10 pt-32">
       <LoadingWatcher sources={[chosenSrc]} />
       <div className="flex w-full max-w-[360px] sm:max-w-[420px] md:max-w-[480px] lg:max-w-[360px] flex-col items-center justify-center gap-4">
         <a
           href="/market"
-          className="relative block aspect-[2/3] w-full"
+          className="relative block aspect-2/3 w-full"
         >
           <Image
             src={chosenSrc}

@@ -37,7 +37,26 @@ const catalog = [
     },
   },
 
-  {
+   {
+    slug: 'castle-shorts',
+    title: 'castle shorts',
+    description:
+      'black shorts with drawstrings, elastic waistline, 100% terry cotton',
+    price: 1490,
+    images: {
+      front: '/products/castle-shorts.png',
+      back: '/products/castle-shorts.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
+   {
     slug: 'frost-bite-tshirt',
     title: 'frost bite t-shirt',
     description:
@@ -53,6 +72,120 @@ const catalog = [
       m: false,
       l: false,
       xl: false,
+    },
+  },
+
+  {
+    slug: 'quite-black-hoodie',
+    title: 'quite black hoodie',
+    description:
+      'Heavyweight, regular hoodie fit, cotton-poly blended fabric, smooth fabric',
+    price: 4490,
+    images: {
+      front: '/products/quite-black-hoodie-front.png',
+      back: '/products/quite-black-hoodie-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
+  {
+    slug: 'quite-grey-hoodie',
+    title: 'quite grey hoodie',
+    description:
+      'Heavyweight, regular hoodie fit, cotton-poly blended fabric, smooth fabric',
+    price: 4490,
+    images: {
+      front: '/products/quite-grey-hoodie-front.png',
+      back: '/products/quite-grey-hoodie-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
+  {
+    slug: 'quite-red-hoodie',
+    title: 'quite red hoodie',
+    description:
+      'Heavyweight, regular hoodie fit, cotton-poly blended fabric, smooth fabric',
+    price: 4490,
+    images: {
+      front: '/products/quite-red-hoodie-front.png',
+      back: '/products/quite-red-hoodie-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
+   {
+    slug: 'quite-black-sweatshirt',
+    title: 'quite black sweatshirt',
+    description:
+      'Heavyweight, regular hoodie fit, cotton-poly blended fabric, smooth fabric',
+    price: 4490,
+    images: {
+      front: '/products/quite-black-sweatshirt-front.png',
+      back: '/products/quite-black-sweatshirt-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
+  {
+    slug: 'quite-white-tshirt',
+    title: 'quite white tshirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 3490,
+    images: {
+      front: '/products/quite-white-tshirt.png',
+      back: '/products/quite-white-tshirt-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: true,
+      l: true,
+      xl: true,
+    },
+  },
+
+  {
+    slug: 'quite-black-tshirt',
+    title: 'quite black tshirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 3490,
+    images: {
+      front: '/products/quite-black-tshirt-front.png',
+      back: '/products/quite-black-tshirt-back.png',
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: true,
+      l: true,
+      xl: true,
     },
   },
 ]
