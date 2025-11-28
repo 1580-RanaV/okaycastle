@@ -26,7 +26,7 @@ export default function Gallery() {
         section::-webkit-scrollbar { display: none; }
       `}</style>
 
-      <div className="mx-auto flex min-h-screen max-w-[1200px] flex-col gap-20 px-6 pb-24 sm:px-10 md:px-16 lg:px-20">
+      <div className="mx-auto flex min-h-screen w-full flex-col gap-0 px-0 pb-0 sm:px-0 md:max-w-[1200px] md:px-10 lg:px-16">
         <LoadingWatcher sources={galleryImages} />
         {/* hero image */}
         {galleryImages.map((src, index) => (

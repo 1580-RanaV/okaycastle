@@ -10,10 +10,10 @@ const Terms = () => {
       <Navbar />
 
       <main
-        className="mx-auto max-w-[900px] px-6 py-12 text-black"
+        className="mx-auto max-w-[900px] px-6 text-black pt-32 pb-64"
         aria-labelledby="terms-title"
       >
-        <header className="mb-8">
+        <header className="">
           <h1
             id="terms-title"
             className="text-2xl font-notch text-black"

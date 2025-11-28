@@ -10,7 +10,7 @@ const catalog = [
       back: '/products/ember-stallion-back.png',
     },
     sizes: {
-      xs: false,
+      xs: true,
       s: false,
       m: false,
       l: false,

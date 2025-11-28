@@ -4,6 +4,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { useState } from 'react'
 
+import { useCart } from './CartProvider'
+
 const ArrowIcon = ({ open }) => (
   <svg
     width="16"
@@ -43,6 +45,7 @@ const navLinks = [
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
+  const { totalCount, openCart } = useCart()
 
   return (
     <div className="pointer-events-none fixed inset-x-0 top-0 z-40">
@@ -82,7 +85,13 @@ export default function Navbar() {
           </Link>
 
           <div className="flex items-center justify-end text-xs uppercase tracking-[0.35em] text-black">
-            <span>Cart 0</span>
+            <button
+              type="button"
+              onClick={openCart}
+              className="pointer-events-auto"
+            >
+              Cart {totalCount}
+            </button>
           </div>
         </div>
 

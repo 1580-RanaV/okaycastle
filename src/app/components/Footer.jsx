@@ -77,11 +77,11 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-            <span className="text-[11px] tracking-[0.14em] text-black">INR</span>
+            <span className="text-[11px] tracking-[0.14em] text-black">INDIA | INR</span>
           </div>
 
           <div className="space-y-3 text-left sm:max-w-md">
-            <p className="text-[11px] tracking-[0.12em] text-black">Join our mailing list</p>
+            <p className="text-[11px] tracking-[0.12em] text-black">Join our list, we may send updates here first.</p>
             <input
               type="email"
               placeholder="Your email"
@@ -105,12 +105,12 @@ export default function Footer() {
               {buttonLabel}
             </button>
             <p className="text-[10px] tracking-[0.08em] text-black/70">
-              By sharing your email and subscribing, you agree to our terms.
+              By sharing your email, you agree to our terms.
             </p>
           </div>
 
-          <div className="flex items-center justify-between text-black">
-            <span>© 2025 OKAYCASTLE STUDIO LLC</span>
+          <div className="flex flex-col items-start gap-2 text-black sm:flex-row sm:items-center sm:justify-between sm:gap-0">
+            <span>OKAYCASTLE STUDIO. all rights reserved.</span>
             <span suppressHydrationWarning>{deviceTime}</span>
           </div>
         </div>

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react'
 import Image from 'next/image'
 
 import ProductMediaCarousel from './ProductMediaCarousel'
+import { useCart } from './CartProvider'
 
 const SIZE_ORDER = [
   { label: 'XS', key: 'xs' },
@@ -14,10 +15,15 @@ const SIZE_ORDER = [
 ]
 
 export default function ProductScreen({ products, initialSlug }) {
+  const { addItem } = useCart()
   const product = useMemo(() => {
     const match = products.find((item) => item.slug === initialSlug)
     return match || products[0]
   }, [products, initialSlug])
+  const detailLines = useMemo(
+    () => (product.description || '').split(',').map((line) => line.trim()).filter(Boolean),
+    [product.description]
+  )
   const currentIndex = useMemo(
     () => products.findIndex((item) => item.slug === product.slug),
     [products, product.slug]
@@ -111,16 +117,35 @@ export default function ProductScreen({ products, initialSlug }) {
 
           <div className="space-y-3 text-sm leading-relaxed text-black/80">
             <p className="text-xs uppercase tracking-[0.18em] text-black">Product Details</p>
-            <p>{product.description}</p>
+            <div className="space-y-1">
+              {detailLines.length
+                ? detailLines.map((line, idx) => (
+                    <p key={`${line}-${idx}`} className="text-sm leading-relaxed text-black/80">
+                      {line}
+                    </p>
+                  ))
+                : <p>{product.description}</p>}
+            </div>
           </div>
 
-          <div className="flex flex-col gap-4 pt-2">
+          <div className="flex flex-col gap-4 pt-2 pb-10">
             {(() => {
               const canBuy = selectedSize && product.sizes?.[selectedSize]
+              const handleAdd = () => {
+                if (!canBuy) return
+                addItem({
+                  slug: product.slug,
+                  title: product.title,
+                  price: product.price,
+                  size: selectedSize?.toUpperCase(),
+                  image: product.images?.front,
+                })
+              }
               return (
                 <button
                   type="button"
                   disabled={!canBuy}
+                  onClick={handleAdd}
                   className={[
                     'inline-flex w-full items-center justify-center border px-8 py-3 text-xs uppercase tracking-[0.2em]',
                     canBuy ? 'border-black bg-black text-white' : 'border-black/10 bg-black/10 text-black/50',
@@ -133,7 +158,7 @@ export default function ProductScreen({ products, initialSlug }) {
             {nextSlug && (
               <a
                 href={`/market/${nextSlug}`}
-                className="text-xs uppercase tracking-[0.15em] text-black"
+                className="mt-auto self-end text-xs uppercase tracking-[0.15em] text-black"
               >
                 Next Item
               </a>
