@@ -33,64 +33,70 @@ const ArrowIcon = ({ open }) => (
   </svg>
 )
 
-const linkClasses = () => 'pointer-events-auto text-xs  tracking-[0.4em] text-black'
+const linkClasses = () => 'pointer-events-auto text-xs tracking-[0.35em] text-black uppercase'
+
+const navLinks = [
+  { href: '/terms', label: 'Terms' },
+  { href: '/gallery', label: 'Gallery' },
+  { href: '/market', label: 'Market' },
+]
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   return (
-    <div className="pointer-events-none fixed inset-0 z-40">
-      <Link
-        href="/"
-        className="pointer-events-auto absolute left-4 top-4 flex items-center"
-      >
-        <Image
-          src="/navbar-logo.png"
-          alt="Okaycastle Studio"
-          width={156}
-          height={148}
-          className="h-20 w-auto object-contain drop-shadow-[0_8px_12px_rgba(0,0,0,0.18)]"
-          priority
-        />
-      </Link>
+    <div className="pointer-events-none fixed inset-x-0 top-0 z-40">
+      <div className="pointer-events-auto mx-auto w-full px-4 pt-4 sm:px-6 lg:px-10">
+        <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-4">
+          <div className="flex items-center gap-6">
+            <button
+              type="button"
+              onClick={() => setMenuOpen((prev) => !prev)}
+              className="flex items-center gap-2 text-xs uppercase tracking-[0.35em] text-black md:hidden"
+            >
+              Menu
+              <ArrowIcon open={menuOpen} />
+            </button>
 
-      {/* Desktop links */}
-      <div className="pointer-events-auto absolute right-4 top-6 hidden items-center gap-6 md:flex">
-        <Link href="/terms" className={linkClasses()}>
-          Terms
-        </Link>
-        <Link href="/gallery" className={linkClasses()}>
-          Gallery
-        </Link>
-        <Link href="/market" className={linkClasses()}>
-          Market
-        </Link>
-      </div>
+            <div className="hidden items-center gap-6 md:flex justify-self-start">
+              {navLinks.map((item) => (
+                <Link key={item.href} href={item.href} className={linkClasses()}>
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
 
-      {/* Mobile menu trigger */}
-      <div className="pointer-events-auto absolute right-4 top-6 md:hidden">
-        <button
-          type="button"
-          onClick={() => setMenuOpen((prev) => !prev)}
-          className="flex items-center gap-2 text-xs  tracking-[0.4em] text-black"
-        >
-          Menu
-          <ArrowIcon open={menuOpen} />
-        </button>
+          <Link
+            href="/"
+            className="justify-self-center"
+          >
+            <Image
+              src="/navbar-logo.png"
+              alt="Okaycastle Studio"
+              width={180}
+              height={60}
+              className="h-20 w-auto object-contain"
+              priority
+            />
+          </Link>
+
+          <div className="flex items-center justify-end text-xs uppercase tracking-[0.35em] text-black">
+            <span>Cart 0</span>
+          </div>
+        </div>
+
+        {/* Mobile menu dropdown */}
         <div
-          className={`origin-top mt-2 flex flex-col items-end gap-2 transition-all duration-300 ease-out ${
+          className={`origin-top mt-3 flex flex-col items-start gap-2 px-1 transition-all duration-300 ease-out md:hidden ${
             menuOpen ? 'opacity-100 translate-y-0' : 'pointer-events-none -translate-y-3 opacity-0'
           }`}
         >
-          {[
-            { href: '/terms', label: 'Terms' },
-            { href: '/gallery', label: 'Gallery' },
-            { href: '/market', label: 'Market' },
-          ].map((item) => (
+          {navLinks.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="px-2 py-1 text-xs  tracking-[0.3em] text-black"
+              className="px-1 py-1 text-xs uppercase tracking-[0.3em] text-black"
               onClick={() => setMenuOpen(false)}
             >
               {item.label}

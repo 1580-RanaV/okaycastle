@@ -32,7 +32,7 @@ const ArrowIcon = ({ direction = 'left' }) => (
   </svg>
 )
 
-export default function ProductMediaCarousel({ images = [], title, maxHeight = '70vh' }) {
+export default function ProductMediaCarousel({ images = [], title, maxHeight = '70vh', showControls = true }) {
   const frames = images.length ? images : ['/logo.png']
   const [index, setIndex] = useState(0)
   const [dragOffset, setDragOffset] = useState(0)
@@ -73,24 +73,28 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
   }
 
   return (
-    <div className="flex w-full flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
+    <div className="flex w-full flex-col items-stretch justify-center gap-0 sm:flex-row sm:items-center sm:gap-6">
       <div
-        className="relative aspect-[3/4] w-full max-w-3xl overflow-hidden"
+        className="relative aspect-[3/4] w-screen max-w-none overflow-hidden sm:w-full sm:max-w-3xl"
         style={{ maxHeight }}
         onTouchStart={handleTouchStart}
         onTouchMove={handleTouchMove}
         onTouchEnd={handleTouchEnd}
       >
-        <div
-          className="absolute inset-y-0 left-0 z-10 hidden w-1/4 cursor-pointer sm:block"
-          onClick={() => goTo(-1)}
-          aria-hidden="true"
-        />
-        <div
-          className="absolute inset-y-0 right-0 z-10 hidden w-1/4 cursor-pointer sm:block"
-          onClick={() => goTo(1)}
-          aria-hidden="true"
-        />
+        {showControls && (
+          <>
+            <div
+              className="absolute inset-y-0 left-0 z-10 hidden w-1/4 cursor-pointer sm:block"
+              onClick={() => goTo(-1)}
+              aria-hidden="true"
+            />
+            <div
+              className="absolute inset-y-0 right-0 z-10 hidden w-1/4 cursor-pointer sm:block"
+              onClick={() => goTo(1)}
+              aria-hidden="true"
+            />
+          </>
+        )}
 
         <div
           className="flex h-full w-full"
@@ -102,7 +106,7 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
           {frames.map((frame, idx) => (
             <div
               key={`${frame}-${idx}`}
-              className="relative h-full w-full shrink-0 bg-white"
+              className="relative h-full w-full shrink-0 bg-[#f2f2f2]"
             >
               <Image
                 src={frame}
@@ -116,24 +120,30 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
           ))}
         </div>
 
-        <div className="pointer-events-none absolute left-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center text-black sm:flex">
-          <ArrowIcon direction="left" />
-        </div>
-        <div className="pointer-events-none absolute right-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center sm:flex">
-          <ArrowIcon direction="right" />
-        </div>
+        {showControls && (
+          <>
+            <div className="pointer-events-none absolute left-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center text-black sm:flex">
+              <ArrowIcon direction="left" />
+            </div>
+            <div className="pointer-events-none absolute right-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center sm:flex">
+              <ArrowIcon direction="right" />
+            </div>
+          </>
+        )}
       </div>
-      <div className="mt-5 flex justify-center gap-2 sm:hidden">
-        {frames.map((_, dotIdx) => (
-          <button
-            key={`indicator-${dotIdx}`}
-            type="button"
-            className={`h-2 w-2 rounded-full border border-black/70 ${dotIdx === index ? 'bg-black' : 'bg-white/70'}`}
-            onClick={() => setIndex(dotIdx)}
-            aria-label={`Show image ${dotIdx + 1}`}
-          />
-        ))}
-      </div>
+      {showControls && (
+        <div className="mt-5 flex justify-center gap-2 sm:hidden">
+          {frames.map((_, dotIdx) => (
+            <button
+              key={`indicator-${dotIdx}`}
+              type="button"
+              className={`h-2 w-2 rounded-full border border-black/70 ${dotIdx === index ? 'bg-black' : 'bg-white/70'}`}
+              onClick={() => setIndex(dotIdx)}
+              aria-label={`Show image ${dotIdx + 1}`}
+            />
+          ))}
+        </div>
+      )}
     </div>
   )
 }

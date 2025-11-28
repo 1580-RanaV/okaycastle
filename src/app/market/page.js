@@ -2,9 +2,16 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 import Navbar from '@/app/components/Navbar'
+import Footer from '@/app/components/Footer'
 import { orderProducts } from '@/data/products'
 
 const orderedProducts = orderProducts()
+
+const formatPrice = (price) =>
+  `RS. ${new Intl.NumberFormat('en-IN', {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(price)}`
 
 export const metadata = {
   title: "OKAYCASTLE MARKETPLACE | TOPS",
@@ -17,42 +24,43 @@ export default function MarketPage() {
     <div className="bg-white text-black">
       <Navbar />
 
-      <main className="mx-auto max-w-6xl px-6 pb-28 pt-16 sm:px-10 lg:px-12">
-        <section className="grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <main className="px-4 pb-28 pt-32 sm:px-6 lg:px-8">
+        <section className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-4">
           {orderedProducts.map((product, index) => (
-            <Link
-              key={product.slug}
-              href={`/market/${product.slug}`}
-              className="group flex flex-col gap-4"
-            >
-              <div className="relative aspect-3/4 w-full overflow-hidden">
-                <Image
-                  src={product.images.front}
-                  alt={`${product.title} front`}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition duration-500 group-hover:opacity-0"
-                  priority={index < 3}
-                />
-                {product.images.back && (
-                  <Image
-                    src={product.images.back}
-                    alt={`${product.title} back`}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover opacity-0 transition duration-500 group-hover:opacity-100"
+            <Link key={product.slug} href={`/market/${product.slug}`} className="group h-full">
+              <div className="flex h-full flex-col gap-3 sm:gap-4">
+                <div className="bg-[#f2f2f2] p-4 sm:p-5 md:p-6">
+                  <div className="relative h-[32vh] w-full max-h-[260px] overflow-hidden sm:h-[38vh] sm:max-h-[320px] md:h-[60vh] md:max-h-none lg:h-[70vh]">
+                    <Image
+                      src={product.images.front}
+                      alt={`${product.title} front`}
+                      fill
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                    className="object-contain group-hover:opacity-0"
+                    priority={index < 4}
                   />
-                )}
-              </div>
+                  {product.images.back && (
+                    <Image
+                      src={product.images.back}
+                      alt={`${product.title} back`}
+                      fill
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                      className="object-contain opacity-0 group-hover:opacity-100"
+                    />
+                  )}
+                </div>
+                </div>
 
-              <div className="text-center">
-                <p className="text-sm">{product.title}</p>
+                <div className="flex flex-col gap-1 text-left text-xs uppercase tracking-[0.08em] text-gray-800 sm:flex-row sm:items-center sm:justify-between">
+                  <p>{product.title}</p>
+                  <p>{formatPrice(product.price)}</p>
+                </div>
               </div>
             </Link>
           ))}
         </section>
       </main>
-
+      <Footer />
     </div>
   )
 }

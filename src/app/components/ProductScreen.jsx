@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
+import Image from 'next/image'
 
 import ProductMediaCarousel from './ProductMediaCarousel'
 
@@ -47,64 +48,97 @@ export default function ProductScreen({ products, initialSlug }) {
       : ''
 
   return (
-    <div className="flex min-h-screen w-full flex-col items-center justify-start bg-white px-6 pb-12 pt-20 text-black sm:px-10 sm:pt-24">
-      <div className="flex w-full max-w-[900px] flex-col items-center gap-6 text-center">
-        <ProductMediaCarousel
-          images={frames}
-          title={product.title}
-          maxHeight="55vh"
-        />
-
-        <div className="space-y-1">
-          <h1 className="text-xl font-light tracking-tight sm:text-2xl">{product.title}</h1>
-          <p className="text-[11px] text-black/70 sm:text-xs">{product.description}</p>
-          <p className="text-sm font-medium tracking-[0.15em]">{priceLabel}</p>
+    <div className="flex min-h-screen w-full flex-col bg-white pb-16 pt-0 text-black md:pt-0 lg:flex-row lg:px-0 lg:pt-0">
+      {/* Images: stacked on desktop, carousel on mobile */}
+      <div className="w-full overflow-hidden lg:w-[40%] lg:pr-0">
+        <div className="block lg:hidden">
+          <ProductMediaCarousel
+            images={frames}
+            title={product.title}
+            maxHeight="70vh"
+            showControls={false}
+          />
         </div>
 
-        <div className="flex flex-wrap justify-center gap-3">
-          {SIZE_ORDER.map((size) => {
-            const available = product.sizes?.[size.key]
-            const isSelected = selectedSize === size.key && available
-            return (
-              <button
-                type="button"
-                key={size.key}
-                className={[
-                  'relative flex min-w-[56px] items-center justify-center px-4 py-3 text-[11px] font-medium uppercase tracking-[0.2em]',
-                  available ? 'cursor-pointer border border-black/20 bg-white text-black' : 'cursor-not-allowed border border-transparent bg-transparent text-black/35',
-                  isSelected && available ? 'bg-black text-white border-black' : '',
-                ].join(' ')}
-                onClick={() => available && setSelectedSize(size.key)}
-                disabled={!available}
+        <div className="hidden flex-col gap-0 lg:flex">
+          {frames.map((frame, idx) => (
+            <div key={`${frame}-${idx}`} className="relative h-[70vh] w-full overflow-hidden bg-[#f2f2f2]">
+              <Image
+                src={frame}
+                alt={`${product.title} frame ${idx + 1}`}
+                fill
+                sizes="(max-width: 1024px) 45vw, 40vw"
+                className="object-contain"
+                priority={idx === 0}
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Content */}
+      <div className="mt-10 flex w-full items-start justify-center px-4 sm:px-6 lg:mt-0 lg:w-[60%] lg:items-center lg:px-10">
+        <div className="w-full max-w-[620px] space-y-10 text-left">
+          <div className="space-y-3">
+            <h1 className="text-sm font-normal uppercase tracking-[0.18em] text-black">
+              {product.title}
+            </h1>
+            <p className="text-sm font-normal text-black/70">{priceLabel}</p>
+          </div>
+
+          <div className="space-y-4">
+            <p className="text-xs uppercase tracking-[0.18em] text-black/70">Select a size</p>
+            <div className="relative w-full border border-black/20 bg-[#f2f2f2] px-3 py-2 text-xs uppercase tracking-[0.15em] text-black">
+              <select
+                className="w-full bg-transparent text-xs uppercase tracking-[0.15em] text-black outline-none"
+                value={selectedSize || ''}
+                onChange={(e) => setSelectedSize(e.target.value || null)}
+              >
+                <option value="" disabled>
+                  Select size
+                </option>
+                {SIZE_ORDER.map((size) => {
+                  const available = product.sizes?.[size.key]
+                  return (
+                    <option key={size.key} value={size.key} disabled={!available}>
+                      {`${size.label}${available ? '' : ' - OUT OF STOCK'}`}
+                    </option>
+                  )
+                })}
+              </select>
+            </div>
+          </div>
+
+          <div className="space-y-3 text-sm leading-relaxed text-black/80">
+            <p className="text-xs uppercase tracking-[0.18em] text-black">Product Details</p>
+            <p>{product.description}</p>
+          </div>
+
+          <div className="flex flex-col gap-4 pt-2">
+            {(() => {
+              const canBuy = selectedSize && product.sizes?.[selectedSize]
+              return (
+                <button
+                  type="button"
+                  disabled={!canBuy}
+                  className={[
+                    'inline-flex w-full items-center justify-center border px-8 py-3 text-xs uppercase tracking-[0.2em]',
+                    canBuy ? 'border-black bg-black text-white' : 'border-black/10 bg-black/10 text-black/50',
+                  ].join(' ')}
                 >
-                {size.label}
-                {!available && (
-                  <span
-                    aria-hidden="true"
-                    className="pointer-events-none absolute left-1/2 top-1/2 h-px w-8 -translate-x-1/2 -translate-y-1/2 rotate-12 bg-black/35"
-                  />
-                )}
-              </button>
-            )
-          })}
-        </div>
-
-        <div className="flex flex-col items-center gap-3 pt-2">
-          <button
-            type="button"
-            disabled
-            className="inline-flex min-w-[140px] items-center justify-center border border-black bg-black px-8 py-3 text-xs text-white opacity-40"
-          >
-            Buy
-          </button>
-          {nextSlug && (
-            <a
-              href={`/market/${nextSlug}`}
-              className="text-[11px] text-black"
-            >
-              ( Next Item )
-            </a>
-          )}
+                  Add to CART
+                </button>
+              )
+            })()}
+            {nextSlug && (
+              <a
+                href={`/market/${nextSlug}`}
+                className="text-xs uppercase tracking-[0.15em] text-black"
+              >
+                Next Item
+              </a>
+            )}
+          </div>
         </div>
       </div>
     </div>

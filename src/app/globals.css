@@ -36,7 +36,7 @@ body {
   background: #ffffff;
   color: #000000;
   font-family: 'font-notch', Arial, Helvetica, sans-serif;
-  font-size: 0.95rem !important; /* force all text to 1rem */
+  font-size: 0.8rem !important; /* force all text to 1rem */
   line-height: 1.4;
   margin: 0;
   padding: 0;
@@ -45,26 +45,26 @@ body {
 
 /* Apply globally to every element */
 * {
-  font-size: 0.95rem !important;
+  font-size: 0.8rem !important;
   box-sizing: border-box;
   letter-spacing: 0;
   text-transform: uppercase;
 }
-
-/* Remove scrollbar for all browsers */
-/* *::-webkit-scrollbar {
-  display: none;
-}
-* {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-} */
 
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
 }
 
 .scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+/* Hide scrollbars globally */
+*::-webkit-scrollbar {
+  display: none;
+}
+* {
   scrollbar-width: none;
   -ms-overflow-style: none;
 }

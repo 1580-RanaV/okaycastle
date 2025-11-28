@@ -2,6 +2,7 @@ import React from 'react'
 import Navbar from './components/Navbar'
 import PhotoGrid from './components/PhotoGrid'
 import CookieBanner from './components/CookieBanner'
+import Footer from './components/Footer'
 
 const page = () => {
   return (
@@ -9,6 +10,7 @@ const page = () => {
       <Navbar />
       <PhotoGrid />
       <CookieBanner />
+      <Footer />
     </div>
   )
 }

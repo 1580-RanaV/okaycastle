@@ -1,13 +1,13 @@
 const catalog = [
   {
-    slug: 'okcstl-core-black-sweatshirt',
-    title: 'Core Logo Black Sweatshirt',
+    slug: 'ember-stallion-tshirt',
+    title: 'ember stallion t-shirt',
     description:
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
-    price: 12490,
+    price: 5490,
     images: {
-      front: '/products/core-sweatshirt-front.png',
-      back: '/products/core-sweatshirt-back.png',
+      front: '/products/ember-stallion-front.png',
+      back: '/products/ember-stallion-back.png',
     },
     sizes: {
       xs: false,
@@ -17,33 +17,16 @@ const catalog = [
       xl: false,
     },
   },
+
   {
-    slug: 'okcstl-core-logo-red-hoodie',
-    title: 'Core Logo Red Hoodie',
-    description:
-      'Heavyweight, regular fit, cotton-poly blended fabric',
-    price: 16490,
-    images: {
-      front: '/products/red-front.png',
-      back: '/products/red-hoodie-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: 'destrier-flamed-tshirt',
-    title: 'Destrier Flamed Tshirt',
+    slug: 'run-of-freedom-tshirt',
+    title: 'run of freedom t-shirt',
     description:
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
-    price: 6990,
+    price: 5490,
     images: {
-      front: '/products/burning-horse-front.png',
-      back: '/products/burning-hose-back.png',
+      front: '/products/run-of-freedom-front.png',
+      back: '/products/blank-black-back.png',
     },
     sizes: {
       xs: false,
@@ -53,105 +36,16 @@ const catalog = [
       xl: false,
     },
   },
+
   {
-    slug: 'be-free-tshirt',
-    title: 'be free Tshirt',
+    slug: 'frost-bite-tshirt',
+    title: 'frost bite t-shirt',
     description:
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
-    price: 6990,
+    price: 5490,
     images: {
-      front: '/products/be-free-front.png',
-      back: '/products/be-free-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-   {
-    slug: 'support-the-creatives-tshirt',
-    title: 'support the creatives Tshirt',
-    description:
-      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
-    price: 6990,
-    images: {
-      front: '/products/support-front.png',
-      back: '/products/support-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: '990-hoodie',
-    title: '990 hoodie',
-    description:
-      'Heavyweight hoodie, regular slightly boxy fit, cotton-poly blended fabric',
-    price: 6990,
-    images: {
-      front: '/products/990hoodie-front.png',
-      back: '/products/990hoodie-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: 'okcstl-tshirt',
-    title: 'the okcstl Tshirt',
-    description:
-      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
-    price: 6990,
-    images: {
-      front: '/products/okcstl-front.png',
-      back: '/products/okcstl-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: 'castle-bros-tshirt',
-    title: 'castle brothers Tshirt',
-    description:
-      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
-    price: 6990,
-    images: {
-      front: '/products/bros-front.png',
-      back: '/products/bros-back.png',
-    },
-    sizes: {
-      xs: false,
-      s: false,
-      m: false,
-      l: false,
-      xl: false,
-    },
-  },
-  {
-    slug: 'castle-court-tshirt',
-    title: 'castle court Tshirt',
-    description:
-      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
-    price: 6990,
-    images: {
-      front: '/products/court-front.png',
-      back: '/products/be-free-back.png',
+      front: '/products/frost-bite-front.png',
+      back: '/products/frost-bite-front.png',
     },
     sizes: {
       xs: false,

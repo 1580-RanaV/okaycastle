@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation'
 
 import Navbar from '@/app/components/Navbar'
+import Footer from '@/app/components/Footer'
 import ProductScreen from '@/app/components/ProductScreen'
 import { getProductBySlug, getProductSlugs, orderProducts } from '@/data/products'
 
@@ -40,6 +41,7 @@ export default async function ProductPage({ params }) {
         products={orderedProducts}
         initialSlug={product.slug}
       />
+      <Footer />
     </div>
   )
 }

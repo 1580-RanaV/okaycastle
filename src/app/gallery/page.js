@@ -2,6 +2,7 @@
 
 import Image from 'next/image'
 import Navbar from '@/app/components/Navbar'
+import Footer from '@/app/components/Footer'
 
 import LoadingWatcher from '@/app/components/LoadingWatcher'
 
@@ -43,6 +44,7 @@ export default function Gallery() {
 
       </div>
     </section>
+    <Footer />
     </>
   )
 }
