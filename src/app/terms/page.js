@@ -10,7 +10,7 @@ const Terms = () => {
       <Navbar />
 
       <main
-        className="mx-auto max-w-[900px] px-6 text-black pt-32 pb-64"
+        className="mx-auto max-w-[900px] px-6 text-black pt-32"
         aria-labelledby="terms-title"
       >
         <header className="">

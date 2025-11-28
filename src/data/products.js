@@ -6,8 +6,12 @@ const catalog = [
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 5490,
     images: {
-      front: '/products/ember-stallion-front.png',
-      back: '/products/ember-stallion-back.png',
+      primary: '/products/ember-stallion-front.png',
+      secondary: '/products/ember-stallion-back.png',
+      gallery: [
+        '/products/ember-stallion-front.png',
+        '/products/ember-stallion-back.png',
+      ],
     },
     sizes: {
       xs: true,
@@ -25,8 +29,12 @@ const catalog = [
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 5490,
     images: {
-      front: '/products/run-of-freedom-front.png',
-      back: '/products/blank-black-back.png',
+      primary: '/products/run-of-freedom-front.png',
+      secondary: '/products/blank-black-back.png',
+      gallery: [
+        '/products/run-of-freedom-front.png',
+        '/products/blank-black-back.png',
+      ],
     },
     sizes: {
       xs: false,
@@ -44,8 +52,8 @@ const catalog = [
       'black shorts with drawstrings, elastic waistline, 100% terry cotton',
     price: 1490,
     images: {
-      front: '/products/castle-shorts.png',
-      back: '/products/castle-shorts.png',
+      primary: '/products/castle-shorts.png',
+      gallery: ['/products/castle-shorts.png'],
     },
     sizes: {
       xs: false,
@@ -63,8 +71,8 @@ const catalog = [
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 5490,
     images: {
-      front: '/products/frost-bite-front.png',
-      back: '/products/frost-bite-front.png',
+      primary: '/products/frost-bite-front.png',
+      gallery: ['/products/frost-bite-front.png'],
     },
     sizes: {
       xs: false,
@@ -82,8 +90,12 @@ const catalog = [
       'Heavyweight, regular hoodie fit, cotton-poly blended fabric, smooth fabric',
     price: 4490,
     images: {
-      front: '/products/quite-black-hoodie-front.png',
-      back: '/products/quite-black-hoodie-back.png',
+      primary: '/products/quite-black-hoodie-front.png',
+      secondary: '/products/quite-black-hoodie-back.png',
+      gallery: [
+        '/products/quite-black-hoodie-front.png',
+        '/products/quite-black-hoodie-back.png',
+      ],
     },
     sizes: {
       xs: false,
@@ -101,8 +113,12 @@ const catalog = [
       'Heavyweight, regular hoodie fit, cotton-poly blended fabric, smooth fabric',
     price: 4490,
     images: {
-      front: '/products/quite-grey-hoodie-front.png',
-      back: '/products/quite-grey-hoodie-back.png',
+      primary: '/products/quite-grey-hoodie-front.png',
+      secondary: '/products/quite-grey-hoodie-back.png',
+      gallery: [
+        '/products/quite-grey-hoodie-front.png',
+        '/products/quite-grey-hoodie-back.png',
+      ],
     },
     sizes: {
       xs: false,
@@ -120,8 +136,12 @@ const catalog = [
       'Heavyweight, regular hoodie fit, cotton-poly blended fabric, smooth fabric',
     price: 4490,
     images: {
-      front: '/products/quite-red-hoodie-front.png',
-      back: '/products/quite-red-hoodie-back.png',
+      primary: '/products/quite-red-hoodie-front.png',
+      secondary: '/products/quite-red-hoodie-back.png',
+      gallery: [
+        '/products/quite-red-hoodie-front.png',
+        '/products/quite-red-hoodie-back.png',
+      ],
     },
     sizes: {
       xs: false,
@@ -139,8 +159,12 @@ const catalog = [
       'Heavyweight, regular hoodie fit, cotton-poly blended fabric, smooth fabric',
     price: 4490,
     images: {
-      front: '/products/quite-black-sweatshirt-front.png',
-      back: '/products/quite-black-sweatshirt-back.png',
+      primary: '/products/quite-black-sweatshirt-front.png',
+      secondary: '/products/quite-black-sweatshirt-back.png',
+      gallery: [
+        '/products/quite-black-sweatshirt-front.png',
+        '/products/quite-black-sweatshirt-back.png',
+      ],
     },
     sizes: {
       xs: false,
@@ -158,8 +182,12 @@ const catalog = [
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 3490,
     images: {
-      front: '/products/quite-white-tshirt.png',
-      back: '/products/quite-white-tshirt-back.png',
+      primary: '/products/quite-white-tshirt.png',
+      secondary: '/products/quite-white-tshirt-back.png',
+      gallery: [
+        '/products/quite-white-tshirt.png',
+        '/products/quite-white-tshirt-back.png',
+      ],
     },
     sizes: {
       xs: false,
@@ -177,8 +205,12 @@ const catalog = [
       'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
     price: 3490,
     images: {
-      front: '/products/quite-black-tshirt-front.png',
-      back: '/products/quite-black-tshirt-back.png',
+      primary: '/products/quite-black-tshirt-front.png',
+      secondary: '/products/quite-black-tshirt-back.png',
+      gallery: [
+        '/products/quite-black-tshirt-front.png',
+        '/products/quite-black-tshirt-back.png',
+      ],
     },
     sizes: {
       xs: false,

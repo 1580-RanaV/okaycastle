@@ -90,7 +90,7 @@ export default function Navbar() {
               onClick={openCart}
               className="pointer-events-auto"
             >
-              Cart {totalCount}
+              Cart ( {totalCount} )
             </button>
           </div>
         </div>

@@ -28,26 +28,40 @@ export default function MarketPage() {
         <section className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-4">
           {orderedProducts.map((product, index) => (
             <Link key={product.slug} href={`/market/${product.slug}`} className="group h-full">
+              {(() => {
+                const primary =
+                  product.images?.primary ||
+                  product.images?.front ||
+                  product.images?.gallery?.[0]
+                const hoverImage =
+                  product.images?.secondary ||
+                  product.images?.hover ||
+                  product.images?.back
+                const showHover = hoverImage && hoverImage !== primary
+                const primaryClasses = showHover
+                  ? 'object-contain group-hover:opacity-0'
+                  : 'object-contain'
+                return (
               <div className="flex h-full flex-col gap-3 sm:gap-4">
                 <div className="bg-[#f2f2f2] p-4 sm:p-5 md:p-6">
-                  <div className="relative h-[32vh] w-full max-h-[260px] overflow-hidden sm:h-[38vh] sm:max-h-[320px] md:h-[60vh] md:max-h-none lg:h-[70vh]">
+                  <div className="relative h-[34vh] w-full max-h-[260px] overflow-hidden sm:h-[40vh] sm:max-h-[320px] md:h-[48vh] md:max-h-[380px] lg:h-[55vh] lg:max-h-[520px]">
                     <Image
-                      src={product.images.front}
+                      src={primary}
                       alt={`${product.title} front`}
                       fill
                       sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                    className="object-contain group-hover:opacity-0"
+                    className={primaryClasses}
                     priority={index < 4}
                   />
-                  {product.images.back && (
-                    <Image
-                      src={product.images.back}
-                      alt={`${product.title} back`}
+                  {showHover ? (
+                      <Image
+                      src={hoverImage}
+                      alt={`${product.title} hover`}
                       fill
                       sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
                       className="object-contain opacity-0 group-hover:opacity-100"
                     />
-                  )}
+                    ) : null}
                 </div>
                 </div>
 
@@ -56,6 +70,8 @@ export default function MarketPage() {
                   <p>{formatPrice(product.price)}</p>
                 </div>
               </div>
+                )
+              })()}
             </Link>
           ))}
         </section>
