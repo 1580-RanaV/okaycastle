@@ -45,6 +45,29 @@ const catalog = [
     },
   },
 
+  {
+    slug: 'gw-tshirt',
+    title: 'the gw t-shirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 5490,
+    images: {
+      primary: '/products/gw-front.png',
+      secondary: '/products/blank-black-back.png',
+      gallery: [
+        '/products/gw-front.png',
+        '/products/blank-black-back.png',
+      ],
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
    {
     slug: 'castle-shorts',
     title: 'castle shorts',

@@ -141,9 +141,14 @@ export default function ProductScreen({ products, initialSlug }) {
                       <p key={`${line}-${idx}`} className="text-sm leading-relaxed text-black/80">
                         {line}
                       </p>
-                    ))
-                  : <p>{product.description}</p>}
+                  ))
+                : <p>{product.description}</p>}
               </div>
+            </div>
+
+            <div className="space-y-3 text-sm leading-relaxed text-black/80">
+              <p className="text-xs uppercase tracking-[0.18em] text-black">Shipping</p>
+              <p className="text-sm leading-relaxed text-black/80">Ships in 10-14 days.</p>
             </div>
 
             <div className="flex flex-col gap-4 pt-2 pb-10">
@@ -225,9 +230,14 @@ export default function ProductScreen({ products, initialSlug }) {
                     <p key={`${line}-${idx}`} className="text-sm leading-relaxed text-black/80">
                       {line}
                     </p>
-                  ))
-                : <p>{product.description}</p>}
+                ))
+              : <p>{product.description}</p>}
             </div>
+          </div>
+
+          <div className="space-y-3 text-sm leading-relaxed text-black/80">
+            <p className="text-xs uppercase tracking-[0.18em] text-black">Shipping</p>
+            <p className="text-sm leading-relaxed text-black/80">Ships in 10-14 days.</p>
           </div>
 
           <div className="flex flex-col gap-4 pt-2 pb-10">
