@@ -23,6 +23,29 @@ const catalog = [
   },
 
   {
+    slug: 'counter-tshirt',
+    title: 'castle counter t-shirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 5490,
+    images: {
+      primary: '/products/counter-front.png',
+      secondary: '/products/counter-back.png',
+      gallery: [
+        '/products/counter-front.png',
+        '/products/counter-back.png',
+      ],
+    },
+    sizes: {
+      xs: true,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
+  {
     slug: 'run-of-freedom-tshirt',
     title: 'run of freedom t-shirt',
     description:
@@ -57,6 +80,52 @@ const catalog = [
       gallery: [
         '/products/gw-front.png',
         '/products/blank-black-back.png',
+      ],
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
+  {
+    slug: 'castle-lettered-tshirt',
+    title: 'the castle letters t-shirt',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 5490,
+    images: {
+      primary: '/products/castle-front.png',
+      secondary: '/products/castle-back.png',
+      gallery: [
+        '/products/castle-front.png',
+        '/products/castle-back.png',
+      ],
+    },
+    sizes: {
+      xs: false,
+      s: false,
+      m: false,
+      l: false,
+      xl: false,
+    },
+  },
+
+  {
+    slug: 'castle-lettered-hoodie',
+    title: 'the castle letters hoodie',
+    description:
+      'Heavyweight, boxy loose drop shoulder fit, cotton-poly blended fabric',
+    price: 5490,
+    images: {
+      primary: '/products/castle-hoodie-front.png',
+      secondary: '/products/quite-black-hoodie-back.png',
+      gallery: [
+        '/products/castle-hoodie-front.png',
+        '/products/quite-black-hoodie-back.png',
       ],
     },
     sizes: {

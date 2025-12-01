@@ -26,21 +26,23 @@ export default function Gallery() {
         section::-webkit-scrollbar { display: none; }
       `}</style>
 
-      <div className="mx-auto flex min-h-screen w-full flex-col gap-0 px-0 pb-0 sm:px-0 md:max-w-[1200px] md:px-10 lg:px-16">
+      <div className="mx-auto flex min-h-screen w-full flex-col gap-8 px-4 pb-16 pt-32 sm:px-6 md:max-w-[1200px] md:px-10 lg:px-16">
         <LoadingWatcher sources={galleryImages} />
-        {/* hero image */}
-        {galleryImages.map((src, index) => (
-          <div className="w-full" key={src}>
-            <Image
-              src={src}
-              alt="Okaycastle studio lookbook"
-              width={1400}
-              height={1900}
-              priority={index === 0}
-              className="h-auto w-full object-cover"
-            />
-          </div>
-        ))}
+
+        <div className="columns-1 gap-0 sm:columns-2">
+          {galleryImages.map((src, index) => (
+            <div key={src} className="break-inside-avoid overflow-hidden">
+              <Image
+                src={src}
+                alt="Okaycastle studio lookbook"
+                width={1400}
+                height={1900}
+                priority={index === 0}
+                className="w-full h-auto object-contain"
+              />
+            </div>
+          ))}
+        </div>
 
       </div>
     </section>

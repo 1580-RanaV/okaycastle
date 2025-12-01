@@ -106,7 +106,7 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
           {frames.map((frame, idx) => (
             <div
               key={`${frame}-${idx}`}
-              className="relative h-full w-full shrink-0 bg-[#f2f2f2]"
+              className="relative h-full w-full shrink-0 bg-[#f0f0f0]"
             >
               <Image
                 src={frame}
@@ -137,7 +137,7 @@ export default function ProductMediaCarousel({ images = [], title, maxHeight = '
             <button
               key={`indicator-${dotIdx}`}
               type="button"
-              className={`h-2 w-2 rounded-full border border-black/70 ${dotIdx === index ? 'bg-black' : 'bg-white/70'}`}
+              className={`h-2 w-2 rounded-full border border-black/70 ${dotIdx === index ? 'bg-black' : 'bg-f0f0f0'}`}
               onClick={() => setIndex(dotIdx)}
               aria-label={`Show image ${dotIdx + 1}`}
             />

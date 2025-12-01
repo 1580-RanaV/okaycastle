@@ -4,7 +4,7 @@ import Image from 'next/image'
 
 import LoadingWatcher from '@/app/components/LoadingWatcher'
 
-const chosenSrc = '/gallery-5.png'
+const chosenSrc = '/cover.png'
 
 export default function PhotoGrid() {
   return (
