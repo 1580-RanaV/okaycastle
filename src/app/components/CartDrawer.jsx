@@ -1,7 +1,8 @@
 'use client'
 
 import Image from 'next/image'
-import { useMemo, useState } from 'react'
+import { useRouter } from 'next/navigation'
+import { useMemo } from 'react'
 
 import { useCart } from './CartProvider'
 import { useFlag } from './useFlag'
@@ -11,19 +12,17 @@ const formatPrice = (price) =>
 
 export default function CartDrawer() {
   const { items, subtotal, isOpen, closeCart, updateQty, removeItem } = useCart()
-  const [checkoutState, setCheckoutState] = useState('idle') // idle | loading | disabled
+  const router = useRouter()
   const newCheckout = useFlag('new-checkout')
 
   const overlayVisible = isOpen
 
   const handleCheckout = () => {
-    if (checkoutState === 'loading' || checkoutState === 'disabled') return
-    setCheckoutState('loading')
-    setTimeout(() => setCheckoutState('disabled'), 1200)
+    closeCart()
+    router.push('/checkout')
   }
 
-  const checkoutLabel =
-    checkoutState === 'loading' ? 'Processing...' : checkoutState === 'disabled' ? 'Checkout disabled, check back later.' : newCheckout ? 'Reserve on WhatsApp' : 'Checkout'
+  const checkoutLabel = newCheckout ? 'Reserve on WhatsApp' : 'Checkout'
 
   const cartEmpty = items.length === 0
 
@@ -124,11 +123,10 @@ export default function CartDrawer() {
           <button
             type="button"
             onClick={handleCheckout}
-            disabled={cartEmpty || checkoutState === 'loading'}
+            disabled={cartEmpty}
             className={[
               'mt-4 w-full px-6 py-3 text-[11px] font-semibold tracking-[0.16em]',
               cartEmpty ? 'bg-black/10 text-black/50' : 'bg-black text-white',
-              checkoutState === 'loading' ? 'opacity-70' : '',
             ].join(' ')}
           >
             {checkoutLabel}

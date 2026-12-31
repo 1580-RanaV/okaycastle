@@ -2,13 +2,21 @@
 
 import { createContext, useContext, useMemo, useState } from 'react'
 
+import { track } from './track'
+
 const CartContext = createContext(null)
 
 export function CartProvider({ children }) {
   const [items, setItems] = useState([])
   const [isOpen, setIsOpen] = useState(false)
 
+  const trackAdd = (slug, size) => {
+    const line = items.find((p) => p.slug === slug && p.size === size)
+    if (!line || line.qty < 2) track('productAdd', { productId: slug, quantity: 1 })
+  }
+
   const addItem = (item) => {
+    trackAdd(item.slug, item.size)
     setItems((prev) => {
       const existingIndex = prev.findIndex(
         (p) => p.slug === item.slug && p.size === item.size
@@ -28,7 +36,10 @@ export function CartProvider({ children }) {
     setItems((prev) => prev.filter((p) => !(p.slug === slug && p.size === size)))
   }
 
+  const clearCart = () => setItems([])
+
   const updateQty = (slug, size, delta) => {
+    if (delta > 0) trackAdd(slug, size)
     setItems((prev) =>
       prev
         .map((p) => {
@@ -55,6 +66,7 @@ export function CartProvider({ children }) {
       addItem,
       removeItem,
       updateQty,
+      clearCart,
     }
   }, [items, isOpen])
 

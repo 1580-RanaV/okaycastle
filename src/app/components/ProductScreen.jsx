@@ -5,6 +5,7 @@ import Image from 'next/image'
 
 import ProductMediaCarousel from './ProductMediaCarousel'
 import { useCart } from './CartProvider'
+import { track } from './track'
 
 const SIZE_ORDER = [
   { label: 'XS', key: 'xs' },
@@ -54,6 +55,10 @@ export default function ProductScreen({ products, initialSlug }) {
     const firstAvailable = SIZE_ORDER.find(({ key }) => product.sizes?.[key])
     return firstAvailable?.key || null
   })
+
+  useEffect(() => {
+    track('productView', product.slug)
+  }, [product.slug])
 
   // reset selected size if product changes
   useEffect(() => {
