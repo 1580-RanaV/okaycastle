@@ -11,6 +11,8 @@ export function useFlag(key) {
   useEffect(() => {
     let timer
     let unsubscribe
+    let active = true
+    let changed = false
     const startedAt = Date.now()
 
     const connect = () => {
@@ -22,13 +24,24 @@ export function useFlag(key) {
         return
       }
 
-      setValue(sdk.boolVariation(key, false))
-      unsubscribe = sdk.onFlagsChange?.((flags) => setValue(flags[key] ?? false))
+      unsubscribe = sdk.onFlagsChange?.((flags) => {
+        if (!active) return
+        changed = true
+        setValue(flags[key] === true)
+      })
+
+      // A newer value from the listener wins over a slow first read.
+      const apply = (result) => {
+        if (active && !changed) setValue(result === true)
+      }
+
+      new Promise((resolve) => resolve(sdk.boolVariation(key, false))).then(apply, () => apply(false))
     }
 
     timer = setTimeout(connect, 0)
 
     return () => {
+      active = false
       clearTimeout(timer)
       unsubscribe?.()
     }
