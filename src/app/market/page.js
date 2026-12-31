@@ -3,6 +3,7 @@ import Link from 'next/link'
 
 import Navbar from '@/app/components/Navbar'
 import Footer from '@/app/components/Footer'
+import ProductLimit from '@/app/components/ProductLimit'
 import { orderProducts } from '@/data/products'
 
 const orderedProducts = orderProducts()
@@ -26,6 +27,7 @@ export default function MarketPage() {
 
       <main className="px-4 pb-28 pt-32 sm:px-6 lg:px-8">
         <section className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-4">
+          <ProductLimit>
           {orderedProducts.map((product, index) => (
             <Link key={product.slug} href={`/market/${product.slug}`} className="group h-full">
               {(() => {
@@ -74,6 +76,7 @@ export default function MarketPage() {
               })()}
             </Link>
           ))}
+          </ProductLimit>
         </section>
       </main>
       <Footer />
