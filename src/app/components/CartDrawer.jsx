@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { useMemo, useState } from 'react'
 
 import { useCart } from './CartProvider'
+import { useFlag } from './useFlag'
 
 const formatPrice = (price) =>
   `Rs. ${new Intl.NumberFormat('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(price || 0)}`
@@ -11,6 +12,7 @@ const formatPrice = (price) =>
 export default function CartDrawer() {
   const { items, subtotal, isOpen, closeCart, updateQty, removeItem } = useCart()
   const [checkoutState, setCheckoutState] = useState('idle') // idle | loading | disabled
+  const newCheckout = useFlag('new-checkout')
 
   const overlayVisible = isOpen
 
@@ -21,7 +23,7 @@ export default function CartDrawer() {
   }
 
   const checkoutLabel =
-    checkoutState === 'loading' ? 'Processing...' : checkoutState === 'disabled' ? 'Checkout disabled, check back later.' : 'Checkout'
+    checkoutState === 'loading' ? 'Processing...' : checkoutState === 'disabled' ? 'Checkout disabled, check back later.' : newCheckout ? 'Reserve on WhatsApp' : 'Checkout'
 
   const cartEmpty = items.length === 0
 
