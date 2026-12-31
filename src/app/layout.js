@@ -1,4 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { LoadingOverlayProvider } from "./components/LoadingOverlay";
 import { CartProvider } from "./components/CartProvider";
@@ -20,6 +21,31 @@ export const metadata = {
     "OKAYCASTLE is a small-batch studio crafting casual-luxury layers by hand, released via WhatsApp reservations.",
 };
 
+// Queues intempt.* calls made before the SDK has loaded.
+const intemptStub = `
+(function () {
+  if (window.intempt) return;
+  var queue = [], pending = [];
+  var methods = ['identify','group','track','record','consent',
+                 'productAdd','productOrdered','productView','logOut',
+                 'optIn','optOut','isUserOptIn','recommendation','search'];
+  var stub = { _isStub: true, _queue: queue, _pendingPromises: pending };
+  methods.forEach(function (m) {
+    stub[m] = function () {
+      var args = [].slice.call(arguments);
+      if (m === 'recommendation' || m === 'search') {
+        return new Promise(function (resolve, reject) {
+          pending.push({ resolve: resolve, reject: reject });
+          queue.push({ method: m, args: args });
+        });
+      }
+      queue.push({ method: m, args: args });
+    };
+  });
+  window.intempt = stub;
+})();
+`;
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
@@ -32,6 +58,13 @@ export default function RootLayout({ children }) {
             <CartDrawer />
           </CartProvider>
         </LoadingOverlayProvider>
+        <Script id="intempt-stub" strategy="beforeInteractive">
+          {intemptStub}
+        </Script>
+        <Script
+          src="https://cdn.intempt.com/v1/zceekz6fm54qz8h4hyxjv2zh"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
