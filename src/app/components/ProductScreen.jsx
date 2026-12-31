@@ -6,6 +6,7 @@ import Image from 'next/image'
 import ProductMediaCarousel from './ProductMediaCarousel'
 import { useCart } from './CartProvider'
 import { track } from './track'
+import { useStringFlag } from './useStringFlag'
 
 const SIZE_ORDER = [
   { label: 'XS', key: 'xs' },
@@ -17,6 +18,7 @@ const SIZE_ORDER = [
 
 export default function ProductScreen({ products, initialSlug }) {
   const { addItem } = useCart()
+  const shippingMessage = useStringFlag('shipping-message', 'Ships in 10-14 days.')
   const product = useMemo(() => {
     const match = products.find((item) => item.slug === initialSlug)
     return match || products[0]
@@ -153,7 +155,7 @@ export default function ProductScreen({ products, initialSlug }) {
 
             <div className="space-y-3 text-sm leading-relaxed text-black/80">
               <p className="text-xs uppercase tracking-[0.18em] text-black">Shipping</p>
-              <p className="text-sm leading-relaxed text-black/80">Ships in 10-14 days.</p>
+              <p className="text-sm leading-relaxed text-black/80">{shippingMessage}</p>
             </div>
 
             <div className="flex flex-col gap-4 pt-2 pb-10">
@@ -242,7 +244,7 @@ export default function ProductScreen({ products, initialSlug }) {
 
           <div className="space-y-3 text-sm leading-relaxed text-black/80">
             <p className="text-xs uppercase tracking-[0.18em] text-black">Shipping</p>
-            <p className="text-sm leading-relaxed text-black/80">Ships in 10-14 days.</p>
+            <p className="text-sm leading-relaxed text-black/80">{shippingMessage}</p>
           </div>
 
           <div className="flex flex-col gap-4 pt-2 pb-10">
